@@ -1,0 +1,102 @@
+# ExamShift base configuration.
+# All experiments are configuration-driven. Override with a profile config.
+
+project:
+  name: ExamShift
+  schema_version: "2.0"
+  seed: 42
+  target: NU_NOTA_MT
+  secondary_target: NU_NOTA_OBJ_AVG
+
+data:
+  raw_dir: .
+  processed_dir: data/processed
+  reports_dir: reports
+  predictions_dir: reports/predictions
+  manifests_dir: data/manifests
+  individual_years: [2018, 2020, 2021, 2022, 2023]
+  aggregate_years: [2024, 2025]
+  missing_years: [2019]
+  profiles:
+    development: 10000
+    research: 50000
+    full: 250000
+  sample_seed: 42
+  min_group_size: 100
+  # 2024/2025 are released as PARTICIPANTES + RESULTADOS with no valid
+  # individual-level key. They are used only for aggregate analyses.
+  aggregate_only_years: [2024, 2025]
+
+features:
+  schema_version: "2.0"
+  # Pre-exam columns. Derived group columns are deliberately excluded from
+  # the predictor matrix unless explicitly requested.
+  include_school_context: true
+  exclude_for_loro: [SG_UF_PROVA, SG_UF_ESC]
+
+temporal:
+  protocols:
+    - name: T2020
+      train_years: [2018]
+      test_year: 2020
+    - name: T2021
+      train_years: [2018, 2020]
+      test_year: 2021
+    - name: T2022
+      train_years: [2018, 2020, 2021]
+      test_year: 2022
+    - name: T2023
+      train_years: [2018, 2020, 2021, 2022]
+      test_year: 2023
+  models: [mean, ridge, elastic_net, random_forest, hist_gb, lightgbm, xgboost, tabular_mlp]
+  final_protocol_seeds: [42, 43, 44]
+  other_protocol_seeds: [42]
+  source_validation_fraction: 0.20
+
+geographic:
+  benchmark_year: 2023
+  models: [ridge, hist_gb, lightgbm, xgboost, tabular_mlp]
+  seeds: [42]
+  source_validation_fraction: 0.20
+
+socioeconomic:
+  benchmark_year: 2023
+  min_group_size: 100
+
+earf:
+  train_years: [2018, 2020, 2021, 2022]
+  test_year: 2023
+  modes: [erm, weight_only, dro_only, full, full_source_only]
+  seeds: [42, 43, 44]
+  epochs: 40
+  batch_size: 256
+  lr: 0.001
+  weight_decay: 0.0001
+  dro_step_size: 0.05
+  lambda_group_var: 0.5
+  conformal_alpha: 0.10
+  internal_validation_fraction: 0.15
+  internal_calibration_fraction: 0.15
+
+shift:
+  years: [2018, 2020, 2021, 2022, 2023]
+  max_sample: 10000
+  psi_bins: 10
+  mmd_max_sample: 2000
+  domain_classifier_max_sample: 8000
+
+tuning:
+  enabled: true
+  backend: grid          # grid | optuna
+  max_trials: 4
+  timeout_sec: 180
+
+tracking:
+  mlflow: false
+  experiment_name: examshift
+
+evaluation:
+  bootstrap_samples: 500
+  confidence: 0.95
+  cluster_column: SG_UF_PROVA
+  min_group_size: 100

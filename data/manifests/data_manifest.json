@@ -1,0 +1,147 @@
+{
+  "official_page": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem",
+  "generated_at_utc": "2026-11-14T18:22:32Z",
+  "editions": [
+    {
+      "year": 2018,
+      "status": "available",
+      "format": "monolithic_csv",
+      "files": [
+        "microdados_enem_2018/DADOS/MICRODADOS_ENEM_2018.csv"
+      ],
+      "sizes_bytes": {
+        "microdados_enem_2018/DADOS/MICRODADOS_ENEM_2018.csv": 2593177261
+      },
+      "sha256": {
+        "microdados_enem_2018/DADOS/MICRODADOS_ENEM_2018.csv": "f42e947a42b9144ac1c94a0ed504ce3a742b445c8b4d81738044bbe1cea1614a"
+      },
+      "note": "Individual-level microdata with pre-exam and score fields.",
+      "official_page": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem"
+    },
+    {
+      "year": 2019,
+      "status": "missing",
+      "format": "none",
+      "files": [],
+      "sizes_bytes": {},
+      "sha256": {},
+      "note": "Edition is not part of the local collection and is documented as a gap.",
+      "official_page": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem"
+    },
+    {
+      "year": 2020,
+      "status": "available",
+      "format": "monolithic_csv",
+      "files": [
+        "microdados_enem_2020/DADOS/MICRODADOS_ENEM_2020.csv"
+      ],
+      "sizes_bytes": {
+        "microdados_enem_2020/DADOS/MICRODADOS_ENEM_2020.csv": 2024556838
+      },
+      "sha256": {
+        "microdados_enem_2020/DADOS/MICRODADOS_ENEM_2020.csv": "beaae01541b8191b503fa86a40d356dac556151b84cbe241936a3cbb75c5ad76"
+      },
+      "note": "Individual-level microdata with pre-exam and score fields.",
+      "official_page": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem"
+    },
+    {
+      "year": 2021,
+      "status": "available",
+      "format": "monolithic_csv",
+      "files": [
+        "microdados_enem_2021/DADOS/MICRODADOS_ENEM_2021.csv"
+      ],
+      "sizes_bytes": {
+        "microdados_enem_2021/DADOS/MICRODADOS_ENEM_2021.csv": 1507939871
+      },
+      "sha256": {
+        "microdados_enem_2021/DADOS/MICRODADOS_ENEM_2021.csv": "84c1106219d195e458875be8e454d24cafc6424aeabea00a331bdd5cc5ac95d4"
+      },
+      "note": "Individual-level microdata with pre-exam and score fields.",
+      "official_page": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem"
+    },
+    {
+      "year": 2022,
+      "status": "available",
+      "format": "monolithic_csv",
+      "files": [
+        "microdados_enem_2022/DADOS/MICRODADOS_ENEM_2022.csv"
+      ],
+      "sizes_bytes": {
+        "microdados_enem_2022/DADOS/MICRODADOS_ENEM_2022.csv": 1568153861
+      },
+      "sha256": {
+        "microdados_enem_2022/DADOS/MICRODADOS_ENEM_2022.csv": "37df472a1f9b791eef4ebcdbb42dd75cc0bdbc09efba7ec724892c3b257c5d28"
+      },
+      "note": "Individual-level microdata with pre-exam and score fields.",
+      "official_page": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem"
+    },
+    {
+      "year": 2023,
+      "status": "available",
+      "format": "monolithic_csv",
+      "files": [
+        "microdados_enem_2023/DADOS/MICRODADOS_ENEM_2023.csv"
+      ],
+      "sizes_bytes": {
+        "microdados_enem_2023/DADOS/MICRODADOS_ENEM_2023.csv": 1777162429
+      },
+      "sha256": {
+        "microdados_enem_2023/DADOS/MICRODADOS_ENEM_2023.csv": "c8b1fae0a97b6ac826d950d16696efa3d89c133b0165128aadd2997c2315b666"
+      },
+      "note": "Individual-level microdata with pre-exam and score fields.",
+      "official_page": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem"
+    },
+    {
+      "year": 2024,
+      "status": "available_aggregate_only",
+      "format": "split_csv",
+      "files": [
+        "microdados_enem_2024/DADOS/PARTICIPANTES_2024.csv",
+        "microdados_enem_2024/DADOS/RESULTADOS_2024.csv"
+      ],
+      "sizes_bytes": {
+        "microdados_enem_2024/DADOS/PARTICIPANTES_2024.csv": 462022669,
+        "microdados_enem_2024/DADOS/RESULTADOS_2024.csv": 1683449589
+      },
+      "sha256": {
+        "microdados_enem_2024/DADOS/PARTICIPANTES_2024.csv": "def5912e7ce8415f05b029a4dbd683a6a54bc35de897c90010d11e6481701458",
+        "microdados_enem_2024/DADOS/RESULTADOS_2024.csv": "6fc3469bb7b67b02840f0d073021ce58358cb68ef896feb017fd5730cb97b49d"
+      },
+      "note": "PARTICIPANTES and RESULTADOS are not linkable at the individual level (NU_SEQUENCIAL is not NU_INSCRICAO). Aggregate use only.",
+      "official_page": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem"
+    },
+    {
+      "year": 2025,
+      "status": "available_aggregate_only",
+      "format": "split_csv",
+      "files": [
+        "microdados_enem_2025/DADOS/PARTICIPANTES_2025.csv",
+        "microdados_enem_2025/DADOS/RESULTADOS_2025.csv"
+      ],
+      "sizes_bytes": {
+        "microdados_enem_2025/DADOS/PARTICIPANTES_2025.csv": 513113794,
+        "microdados_enem_2025/DADOS/RESULTADOS_2025.csv": 2115499721
+      },
+      "sha256": {
+        "microdados_enem_2025/DADOS/PARTICIPANTES_2025.csv": "3c06b33d9a618175c4736b464e9f9d278154ff97a3729ee64c19c71e078d1586",
+        "microdados_enem_2025/DADOS/RESULTADOS_2025.csv": "5df5ebed6395a3e69e3dc3b3c9731930312597318ff4dfc178b136514796803d"
+      },
+      "note": "PARTICIPANTES and RESULTADOS are not linkable at the individual level (NU_SEQUENCIAL is not NU_INSCRICAO). Aggregate use only.",
+      "official_page": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem"
+    }
+  ],
+  "archives": [
+    {
+      "path": "microdados_enem_2025.zip",
+      "size_bytes": 1035674693,
+      "sha256": "b8d3e72cbf387ee08f18d552367005429017d43eea1f6d4b9bafe1d83a116071"
+    }
+  ],
+  "notes": [
+    "SHA-256 hashes are of local artifacts, not official published checksums.",
+    "2019 is absent from the local collection.",
+    "2024 and 2025 are aggregate-only because the public files cannot be linked.",
+    "2025 was available locally as a ZIP previously downloaded from the official source."
+  ]
+}

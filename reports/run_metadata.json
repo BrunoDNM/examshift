@@ -1,0 +1,17 @@
+{
+  "profile": "research",
+  "main_suite_wall_time_sec": 4452.5,
+  "main_suite_peak_rss_mb": 3189.47,
+  "earf_rerun_wall_time_sec": 3212.6,
+  "development_suite_wall_time_sec": 460.5,
+  "hardware": {
+    "cpu_count": 8,
+    "memory_gib": 15,
+    "gpu": "none (CPU-only PyTorch)"
+  },
+  "notes": [
+    "Wall times are taken from the CLI completion logs.",
+    "The main-suite peak RSS was recorded in the summary generated at the end of the main suite.",
+    "A later summary-only invocation reports its own smaller process RSS; use this file for the main-suite cost."
+  ]
+}

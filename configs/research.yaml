@@ -1,0 +1,16 @@
+extends: base.yaml
+profile: research
+
+temporal:
+  final_protocol_seeds: [42, 43, 44]
+  other_protocol_seeds: [42]
+
+earf:
+  seeds: [42, 43, 44]
+  epochs: 40
+
+tuning:
+  max_trials: 2
+
+evaluation:
+  bootstrap_samples: 500

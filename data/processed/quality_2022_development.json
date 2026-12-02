@@ -1,0 +1,143 @@
+{
+  "year": 2022,
+  "rows": 10000,
+  "columns": 45,
+  "duplicate_ids": 0,
+  "target": {
+    "non_null": 10000,
+    "mean": 541.895,
+    "std": 117.837
+  },
+  "secondary_target_mean": 522.806,
+  "missing_fraction": {
+    "TP_ENSINO": 0.5113,
+    "SG_UF_ESC": 0.6436,
+    "TP_DEPENDENCIA_ADM_ESC": 0.6436,
+    "TP_LOCALIZACAO_ESC": 0.6436,
+    "TP_SIT_FUNC_ESC": 0.6436,
+    "NU_NOTA_CH": 0.0025,
+    "NU_NOTA_LC": 0.0025,
+    "NU_NOTA_REDACAO": 0.0025,
+    "NU_NOTA_OBJ_AVG": 0.0025
+  },
+  "group_counts": {
+    "NO_REGIAO": {
+      "Nordeste": 3607,
+      "Sudeste": 3384,
+      "Sul": 1099,
+      "Norte": 1065,
+      "Centro-Oeste": 845
+    },
+    "INCOME_TIER": {
+      "Low": 6258,
+      "Medium": 2790,
+      "High": 952
+    },
+    "PARENTAL_EDU_TIER": {
+      "Medium": 4901,
+      "High": 3027,
+      "Low": 1888,
+      "Unknown": 184
+    },
+    "NO_ESCOLA": {
+      "N\u00e3o informado": 5021,
+      "P\u00fablica": 3946,
+      "Privada": 1033
+    },
+    "NO_DEPENDENCIA_ESC": {
+      "Unknown": 6436,
+      "Estadual": 2198,
+      "Privada": 1090,
+      "Federal": 246,
+      "Municipal": 30
+    },
+    "NO_LOCALIZACAO_ESC": {
+      "Unknown": 6436,
+      "Urbana": 3445,
+      "Rural": 119
+    },
+    "UF_PROVA": {
+      "SP": 1535,
+      "MG": 915,
+      "BA": 827,
+      "RJ": 752,
+      "CE": 687,
+      "PA": 588,
+      "PE": 535,
+      "RS": 457,
+      "PR": 419,
+      "MA": 364,
+      "GO": 351,
+      "PB": 313,
+      "RN": 264,
+      "PI": 246,
+      "DF": 223,
+      "SC": 223,
+      "SE": 189,
+      "ES": 182,
+      "AL": 182,
+      "AM": 180,
+      "MT": 146,
+      "MS": 125,
+      "RO": 90,
+      "AP": 70,
+      "TO": 63,
+      "AC": 55,
+      "RR": 19
+    }
+  },
+  "numeric_summary": {
+    "NU_NOTA_MT": {
+      "count": 10000,
+      "mean": 541.895,
+      "std": 117.837,
+      "min": 337.4,
+      "p01": 355.699,
+      "p25": 445.275,
+      "median": 527.95,
+      "p75": 621.5,
+      "p99": 857.2,
+      "max": 973.2
+    },
+    "NU_NOTA_OBJ_AVG": {
+      "count": 9975,
+      "mean": 522.806,
+      "std": 74.542,
+      "min": 201.3,
+      "p01": 386.643,
+      "p25": 467.637,
+      "median": 514.75,
+      "p75": 569.85,
+      "p99": 720.029,
+      "max": 802.45
+    },
+    "TP_FAIXA_ETARIA": {
+      "count": 10000,
+      "mean": 4.826,
+      "std": 3.383,
+      "min": 1.0,
+      "p01": 2.0,
+      "p25": 3.0,
+      "median": 3.0,
+      "p75": 6.0,
+      "p99": 15.0,
+      "max": 20.0
+    },
+    "Q005": {
+      "count": 10000,
+      "mean": 3.746,
+      "std": 1.338,
+      "min": 1.0,
+      "p01": 1.0,
+      "p25": 3.0,
+      "median": 4.0,
+      "p75": 4.0,
+      "p99": 8.0,
+      "max": 20.0
+    }
+  },
+  "notes": [
+    "Group counts are descriptive and are not used for model selection.",
+    "No personally identifying information is included in this report."
+  ]
+}

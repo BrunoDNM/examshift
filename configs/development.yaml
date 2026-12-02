@@ -1,0 +1,21 @@
+extends: base.yaml
+profile: development
+
+temporal:
+  final_protocol_seeds: [42]
+  other_protocol_seeds: [42]
+
+earf:
+  seeds: [42]
+  epochs: 20
+
+tuning:
+  max_trials: 2
+  timeout_sec: 60
+
+shift:
+  max_sample: 5000
+  mmd_max_sample: 1000
+
+evaluation:
+  bootstrap_samples: 200

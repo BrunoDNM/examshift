@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Experiment tracking
+mlruns/
+*.db
+*.sqlite
+
+# Large/raw data (reproducible from official sources)
+data/raw/
+microdados_enem_*/
+microdados_enem_*.zip
+*.crdownload
+data/processed/*.parquet
+data/processed/*.meta.json
+reports/predictions/*.parquet
+
+# OS/editor
+.DS_Store
+*.swp
+
+# Local data symlinks
+/microdados_enem_*
+/examshift
+data/manifests/sha256_cache.json
+
+# Local environments, credentials, intermediate outputs and backups
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.pid
+*.bak
+*.py[cod]
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+.DS_Store
+
+/reports/predictions/
+/reports/logs/
+/reports/run_log_*.jsonl

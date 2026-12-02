@@ -1,0 +1,3160 @@
+{
+  "experiment": "E_distribution_shift",
+  "years": [
+    2018,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "pairs": {
+    "2018->2020": {
+      "features": [
+        {
+          "feature": "TP_ENSINO",
+          "type": "categorical",
+          "psi": 0.945,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0673,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Significant"
+        },
+        {
+          "feature": "TP_ST_CONCLUSAO",
+          "type": "categorical",
+          "psi": 0.1915,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0212,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Moderate"
+        },
+        {
+          "feature": "Q006",
+          "type": "categorical",
+          "psi": 0.1451,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.1771,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Moderate"
+        },
+        {
+          "feature": "TP_DEPENDENCIA_ADM_ESC",
+          "type": "categorical",
+          "psi": 0.1185,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.152,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Moderate"
+        },
+        {
+          "feature": "SG_UF_ESC",
+          "type": "categorical",
+          "psi": 0.0494,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0811,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.155312,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ESCOLA",
+          "type": "categorical",
+          "psi": 0.0487,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.054,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q025",
+          "type": "categorical",
+          "psi": 0.0403,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0825,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "SG_UF_PROVA",
+          "type": "categorical",
+          "psi": 0.0204,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0528,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.002696,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q002",
+          "type": "categorical",
+          "psi": 0.0194,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0532,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q024",
+          "type": "categorical",
+          "psi": 0.0171,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0602,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q001",
+          "type": "categorical",
+          "psi": 0.0141,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0461,
+          "ks_p_value": NaN,
+          "chi2_p_value": 1.2e-05,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q005",
+          "type": "numeric",
+          "psi": 0.0108,
+          "wasserstein_distance": 0.1597,
+          "tv_distance": NaN,
+          "ks_p_value": 0.00079,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q004",
+          "type": "categorical",
+          "psi": 0.0105,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0382,
+          "ks_p_value": NaN,
+          "chi2_p_value": 9.2e-05,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_SIT_FUNC_ESC",
+          "type": "categorical",
+          "psi": 0.0082,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0021,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.471218,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ANO_CONCLUIU",
+          "type": "numeric",
+          "psi": 0.0058,
+          "wasserstein_distance": 0.2428,
+          "tv_distance": NaN,
+          "ks_p_value": 0.0,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q008",
+          "type": "categorical",
+          "psi": 0.0056,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0271,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.008172,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q003",
+          "type": "categorical",
+          "psi": 0.0033,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0225,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.144154,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_FAIXA_ETARIA",
+          "type": "numeric",
+          "psi": 0.0024,
+          "wasserstein_distance": 0.0794,
+          "tv_distance": NaN,
+          "ks_p_value": 0.744274,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_NACIONALIDADE",
+          "type": "categorical",
+          "psi": 0.0023,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.006,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.234188,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ESTADO_CIVIL",
+          "type": "categorical",
+          "psi": 0.002,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0032,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.318334,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_COR_RACA",
+          "type": "categorical",
+          "psi": 0.0019,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0144,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.444837,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q022",
+          "type": "categorical",
+          "psi": 0.0016,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0194,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.39474,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_LINGUA",
+          "type": "categorical",
+          "psi": 0.0011,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0162,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.109445,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q010",
+          "type": "categorical",
+          "psi": 0.0006,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0102,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.82785,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_LOCALIZACAO_ESC",
+          "type": "categorical",
+          "psi": 0.0001,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0013,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.927369,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_SEXO",
+          "type": "categorical",
+          "psi": 0.0,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0018,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.871015,
+          "severity": "Negligible"
+        }
+      ],
+      "mean_psi": 0.0641,
+      "max_psi": 0.945,
+      "n_significant_features": 1,
+      "n_moderate_features": 3,
+      "mmd_rbf": 0.025468,
+      "domain_auc": {
+        "auc": 0.8759,
+        "n_source": 4000,
+        "n_target": 4000,
+        "features": [
+          "TP_FAIXA_ETARIA",
+          "TP_SEXO",
+          "TP_ESTADO_CIVIL",
+          "TP_COR_RACA",
+          "TP_NACIONALIDADE",
+          "TP_ST_CONCLUSAO",
+          "TP_ANO_CONCLUIU",
+          "TP_ESCOLA",
+          "TP_ENSINO",
+          "SG_UF_PROVA",
+          "TP_LINGUA",
+          "TP_DEPENDENCIA_ADM_ESC",
+          "TP_LOCALIZACAO_ESC",
+          "TP_SIT_FUNC_ESC",
+          "SG_UF_ESC",
+          "Q001",
+          "Q002",
+          "Q003",
+          "Q004",
+          "Q005",
+          "Q006",
+          "Q008",
+          "Q010",
+          "Q022",
+          "Q024",
+          "Q025"
+        ]
+      },
+      "target_shift": {
+        "source_mean": 534.296,
+        "target_mean": 517.579,
+        "standardized_mean_difference": -0.1632,
+        "psi": 0.1365,
+        "wasserstein_distance": 19.6257,
+        "ks_p_value": 0.0
+      },
+      "source_year": 2018,
+      "target_year": 2020
+    },
+    "2018->2021": {
+      "features": [
+        {
+          "feature": "TP_ENSINO",
+          "type": "categorical",
+          "psi": 0.9593,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0672,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Significant"
+        },
+        {
+          "feature": "Q025",
+          "type": "categorical",
+          "psi": 0.2224,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.1716,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Moderate"
+        },
+        {
+          "feature": "TP_ST_CONCLUSAO",
+          "type": "categorical",
+          "psi": 0.2149,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0784,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Moderate"
+        },
+        {
+          "feature": "Q006",
+          "type": "categorical",
+          "psi": 0.1318,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.1486,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Moderate"
+        },
+        {
+          "feature": "TP_ESCOLA",
+          "type": "categorical",
+          "psi": 0.1145,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.136,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Moderate"
+        },
+        {
+          "feature": "TP_DEPENDENCIA_ADM_ESC",
+          "type": "categorical",
+          "psi": 0.11,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.147,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Moderate"
+        },
+        {
+          "feature": "Q002",
+          "type": "categorical",
+          "psi": 0.0826,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.1252,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "SG_UF_ESC",
+          "type": "categorical",
+          "psi": 0.0597,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0977,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.005712,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q001",
+          "type": "categorical",
+          "psi": 0.0504,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.084,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_FAIXA_ETARIA",
+          "type": "numeric",
+          "psi": 0.0454,
+          "wasserstein_distance": 0.6116,
+          "tv_distance": NaN,
+          "ks_p_value": 0.0,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q022",
+          "type": "categorical",
+          "psi": 0.0449,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.099,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q008",
+          "type": "categorical",
+          "psi": 0.0439,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0952,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q004",
+          "type": "categorical",
+          "psi": 0.042,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0836,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q024",
+          "type": "categorical",
+          "psi": 0.0368,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0604,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q010",
+          "type": "categorical",
+          "psi": 0.0332,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0858,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ANO_CONCLUIU",
+          "type": "numeric",
+          "psi": 0.0328,
+          "wasserstein_distance": 0.672,
+          "tv_distance": NaN,
+          "ks_p_value": 0.0,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q003",
+          "type": "categorical",
+          "psi": 0.0273,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0648,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_COR_RACA",
+          "type": "categorical",
+          "psi": 0.0198,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.068,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "SG_UF_PROVA",
+          "type": "categorical",
+          "psi": 0.0189,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0508,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.007741,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q005",
+          "type": "numeric",
+          "psi": 0.0187,
+          "wasserstein_distance": 0.1614,
+          "tv_distance": NaN,
+          "ks_p_value": 2.2e-05,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_LINGUA",
+          "type": "categorical",
+          "psi": 0.0166,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0644,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ESTADO_CIVIL",
+          "type": "categorical",
+          "psi": 0.0122,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0274,
+          "ks_p_value": NaN,
+          "chi2_p_value": 5e-06,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_SIT_FUNC_ESC",
+          "type": "categorical",
+          "psi": 0.0117,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0062,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.060356,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_NACIONALIDADE",
+          "type": "categorical",
+          "psi": 0.0067,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0116,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.002498,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_SEXO",
+          "type": "categorical",
+          "psi": 0.0009,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0146,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.142993,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_LOCALIZACAO_ESC",
+          "type": "categorical",
+          "psi": 0.0002,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0022,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.795409,
+          "severity": "Negligible"
+        }
+      ],
+      "mean_psi": 0.0907,
+      "max_psi": 0.9593,
+      "n_significant_features": 1,
+      "n_moderate_features": 5,
+      "mmd_rbf": 0.025265,
+      "domain_auc": {
+        "auc": 0.8667,
+        "n_source": 4000,
+        "n_target": 4000,
+        "features": [
+          "TP_FAIXA_ETARIA",
+          "TP_SEXO",
+          "TP_ESTADO_CIVIL",
+          "TP_COR_RACA",
+          "TP_NACIONALIDADE",
+          "TP_ST_CONCLUSAO",
+          "TP_ANO_CONCLUIU",
+          "TP_ESCOLA",
+          "TP_ENSINO",
+          "SG_UF_PROVA",
+          "TP_LINGUA",
+          "TP_DEPENDENCIA_ADM_ESC",
+          "TP_LOCALIZACAO_ESC",
+          "TP_SIT_FUNC_ESC",
+          "SG_UF_ESC",
+          "Q001",
+          "Q002",
+          "Q003",
+          "Q004",
+          "Q005",
+          "Q006",
+          "Q008",
+          "Q010",
+          "Q022",
+          "Q024",
+          "Q025"
+        ]
+      },
+      "target_shift": {
+        "source_mean": 534.296,
+        "target_mean": 536.076,
+        "standardized_mean_difference": 0.0174,
+        "psi": 0.0248,
+        "wasserstein_distance": 8.7305,
+        "ks_p_value": 0.000249
+      },
+      "source_year": 2018,
+      "target_year": 2021
+    },
+    "2018->2022": {
+      "features": [
+        {
+          "feature": "TP_ENSINO",
+          "type": "categorical",
+          "psi": 0.9654,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0672,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Significant"
+        },
+        {
+          "feature": "TP_ST_CONCLUSAO",
+          "type": "categorical",
+          "psi": 0.2454,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.121,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Moderate"
+        },
+        {
+          "feature": "Q025",
+          "type": "categorical",
+          "psi": 0.2245,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.1722,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Moderate"
+        },
+        {
+          "feature": "TP_ESCOLA",
+          "type": "categorical",
+          "psi": 0.1692,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.1786,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Moderate"
+        },
+        {
+          "feature": "Q006",
+          "type": "categorical",
+          "psi": 0.1033,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.1438,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Moderate"
+        },
+        {
+          "feature": "Q002",
+          "type": "categorical",
+          "psi": 0.0882,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.1202,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ANO_CONCLUIU",
+          "type": "numeric",
+          "psi": 0.0842,
+          "wasserstein_distance": 1.0264,
+          "tv_distance": NaN,
+          "ks_p_value": 0.0,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_DEPENDENCIA_ADM_ESC",
+          "type": "categorical",
+          "psi": 0.0798,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.1251,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_FAIXA_ETARIA",
+          "type": "numeric",
+          "psi": 0.0712,
+          "wasserstein_distance": 0.833,
+          "tv_distance": NaN,
+          "ks_p_value": 0.0,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "SG_UF_ESC",
+          "type": "categorical",
+          "psi": 0.0627,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.1055,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.001644,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q001",
+          "type": "categorical",
+          "psi": 0.0563,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0918,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q022",
+          "type": "categorical",
+          "psi": 0.0392,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0946,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q024",
+          "type": "categorical",
+          "psi": 0.0388,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.079,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q004",
+          "type": "categorical",
+          "psi": 0.038,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0816,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q008",
+          "type": "categorical",
+          "psi": 0.0337,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0812,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ESTADO_CIVIL",
+          "type": "categorical",
+          "psi": 0.0294,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.043,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q005",
+          "type": "numeric",
+          "psi": 0.0281,
+          "wasserstein_distance": 0.1958,
+          "tv_distance": NaN,
+          "ks_p_value": 0.0,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "SG_UF_PROVA",
+          "type": "categorical",
+          "psi": 0.0278,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.065,
+          "ks_p_value": NaN,
+          "chi2_p_value": 1e-05,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q010",
+          "type": "categorical",
+          "psi": 0.0251,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0692,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q003",
+          "type": "categorical",
+          "psi": 0.0223,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0622,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_LINGUA",
+          "type": "categorical",
+          "psi": 0.0178,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0666,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_COR_RACA",
+          "type": "categorical",
+          "psi": 0.0149,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0568,
+          "ks_p_value": NaN,
+          "chi2_p_value": 1e-06,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_NACIONALIDADE",
+          "type": "categorical",
+          "psi": 0.0062,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.01,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.004472,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_LOCALIZACAO_ESC",
+          "type": "categorical",
+          "psi": 0.0032,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0106,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.122759,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_SIT_FUNC_ESC",
+          "type": "categorical",
+          "psi": 0.0018,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0022,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.701749,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_SEXO",
+          "type": "categorical",
+          "psi": 0.0009,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0146,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.142993,
+          "severity": "Negligible"
+        }
+      ],
+      "mean_psi": 0.0953,
+      "max_psi": 0.9654,
+      "n_significant_features": 1,
+      "n_moderate_features": 4,
+      "mmd_rbf": 0.032471,
+      "domain_auc": {
+        "auc": 0.868,
+        "n_source": 4000,
+        "n_target": 4000,
+        "features": [
+          "TP_FAIXA_ETARIA",
+          "TP_SEXO",
+          "TP_ESTADO_CIVIL",
+          "TP_COR_RACA",
+          "TP_NACIONALIDADE",
+          "TP_ST_CONCLUSAO",
+          "TP_ANO_CONCLUIU",
+          "TP_ESCOLA",
+          "TP_ENSINO",
+          "SG_UF_PROVA",
+          "TP_LINGUA",
+          "TP_DEPENDENCIA_ADM_ESC",
+          "TP_LOCALIZACAO_ESC",
+          "TP_SIT_FUNC_ESC",
+          "SG_UF_ESC",
+          "Q001",
+          "Q002",
+          "Q003",
+          "Q004",
+          "Q005",
+          "Q006",
+          "Q008",
+          "Q010",
+          "Q022",
+          "Q024",
+          "Q025"
+        ]
+      },
+      "target_shift": {
+        "source_mean": 534.296,
+        "target_mean": 543.065,
+        "standardized_mean_difference": 0.0856,
+        "psi": 0.053,
+        "wasserstein_distance": 16.6525,
+        "ks_p_value": 0.0
+      },
+      "source_year": 2018,
+      "target_year": 2022
+    },
+    "2018->2023": {
+      "features": [
+        {
+          "feature": "TP_ENSINO",
+          "type": "categorical",
+          "psi": 0.9641,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0686,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Significant"
+        },
+        {
+          "feature": "Q025",
+          "type": "categorical",
+          "psi": 0.2294,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.1736,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Moderate"
+        },
+        {
+          "feature": "TP_ST_CONCLUSAO",
+          "type": "categorical",
+          "psi": 0.2291,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.1046,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Moderate"
+        },
+        {
+          "feature": "TP_ESCOLA",
+          "type": "categorical",
+          "psi": 0.1457,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.1622,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Moderate"
+        },
+        {
+          "feature": "Q006",
+          "type": "categorical",
+          "psi": 0.1119,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.148,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Moderate"
+        },
+        {
+          "feature": "Q002",
+          "type": "categorical",
+          "psi": 0.0872,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.1204,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "SG_UF_ESC",
+          "type": "categorical",
+          "psi": 0.0738,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.1065,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.000259,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ANO_CONCLUIU",
+          "type": "numeric",
+          "psi": 0.0688,
+          "wasserstein_distance": 0.928,
+          "tv_distance": NaN,
+          "ks_p_value": 0.0,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_FAIXA_ETARIA",
+          "type": "numeric",
+          "psi": 0.0659,
+          "wasserstein_distance": 0.6792,
+          "tv_distance": NaN,
+          "ks_p_value": 0.0,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q024",
+          "type": "categorical",
+          "psi": 0.0628,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.117,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_DEPENDENCIA_ADM_ESC",
+          "type": "categorical",
+          "psi": 0.0599,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.1084,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q001",
+          "type": "categorical",
+          "psi": 0.0538,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0916,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "SG_UF_PROVA",
+          "type": "categorical",
+          "psi": 0.0313,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0662,
+          "ks_p_value": NaN,
+          "chi2_p_value": 1e-06,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q004",
+          "type": "categorical",
+          "psi": 0.0245,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0644,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q022",
+          "type": "categorical",
+          "psi": 0.0231,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0732,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q005",
+          "type": "numeric",
+          "psi": 0.0218,
+          "wasserstein_distance": 0.2024,
+          "tv_distance": NaN,
+          "ks_p_value": 0.0,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_LINGUA",
+          "type": "categorical",
+          "psi": 0.0193,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0694,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_COR_RACA",
+          "type": "categorical",
+          "psi": 0.0192,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0606,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q008",
+          "type": "categorical",
+          "psi": 0.0187,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.062,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ESTADO_CIVIL",
+          "type": "categorical",
+          "psi": 0.0181,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0308,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q003",
+          "type": "categorical",
+          "psi": 0.0155,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0522,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q010",
+          "type": "categorical",
+          "psi": 0.0074,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0382,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.00103,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_SIT_FUNC_ESC",
+          "type": "categorical",
+          "psi": 0.007,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0049,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.182015,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_NACIONALIDADE",
+          "type": "categorical",
+          "psi": 0.0053,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0102,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.011436,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_SEXO",
+          "type": "categorical",
+          "psi": 0.0019,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0212,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.032452,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_LOCALIZACAO_ESC",
+          "type": "categorical",
+          "psi": 0.0003,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0032,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.672857,
+          "severity": "Negligible"
+        }
+      ],
+      "mean_psi": 0.091,
+      "max_psi": 0.9641,
+      "n_significant_features": 1,
+      "n_moderate_features": 4,
+      "mmd_rbf": 0.027201,
+      "domain_auc": {
+        "auc": 0.8803,
+        "n_source": 4000,
+        "n_target": 4000,
+        "features": [
+          "TP_FAIXA_ETARIA",
+          "TP_SEXO",
+          "TP_ESTADO_CIVIL",
+          "TP_COR_RACA",
+          "TP_NACIONALIDADE",
+          "TP_ST_CONCLUSAO",
+          "TP_ANO_CONCLUIU",
+          "TP_ESCOLA",
+          "TP_ENSINO",
+          "SG_UF_PROVA",
+          "TP_LINGUA",
+          "TP_DEPENDENCIA_ADM_ESC",
+          "TP_LOCALIZACAO_ESC",
+          "TP_SIT_FUNC_ESC",
+          "SG_UF_ESC",
+          "Q001",
+          "Q002",
+          "Q003",
+          "Q004",
+          "Q005",
+          "Q006",
+          "Q008",
+          "Q010",
+          "Q022",
+          "Q024",
+          "Q025"
+        ]
+      },
+      "target_shift": {
+        "source_mean": 534.296,
+        "target_mean": 537.555,
+        "standardized_mean_difference": 0.0318,
+        "psi": 0.141,
+        "wasserstein_distance": 23.8483,
+        "ks_p_value": 0.0
+      },
+      "source_year": 2018,
+      "target_year": 2023
+    },
+    "2020->2021": {
+      "features": [
+        {
+          "feature": "Q025",
+          "type": "categorical",
+          "psi": 0.0581,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.079,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q006",
+          "type": "categorical",
+          "psi": 0.0398,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0842,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "SG_UF_ESC",
+          "type": "categorical",
+          "psi": 0.0358,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0604,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.562262,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_FAIXA_ETARIA",
+          "type": "numeric",
+          "psi": 0.0328,
+          "wasserstein_distance": 0.5846,
+          "tv_distance": NaN,
+          "ks_p_value": 0.0,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q024",
+          "type": "categorical",
+          "psi": 0.0239,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.058,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q002",
+          "type": "categorical",
+          "psi": 0.0214,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0679,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ESCOLA",
+          "type": "categorical",
+          "psi": 0.0213,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0712,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ST_CONCLUSAO",
+          "type": "categorical",
+          "psi": 0.021,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0712,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q022",
+          "type": "categorical",
+          "psi": 0.0198,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0671,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q010",
+          "type": "categorical",
+          "psi": 0.0193,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0637,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q003",
+          "type": "categorical",
+          "psi": 0.016,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0593,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q008",
+          "type": "categorical",
+          "psi": 0.0159,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0573,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "SG_UF_PROVA",
+          "type": "categorical",
+          "psi": 0.0154,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0466,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.057805,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q004",
+          "type": "categorical",
+          "psi": 0.0132,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0488,
+          "ks_p_value": NaN,
+          "chi2_p_value": 4e-06,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ANO_CONCLUIU",
+          "type": "numeric",
+          "psi": 0.0123,
+          "wasserstein_distance": 0.4082,
+          "tv_distance": NaN,
+          "ks_p_value": 0.0,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_COR_RACA",
+          "type": "categorical",
+          "psi": 0.0118,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0524,
+          "ks_p_value": NaN,
+          "chi2_p_value": 2e-05,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q001",
+          "type": "categorical",
+          "psi": 0.0114,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.042,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.000211,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ESTADO_CIVIL",
+          "type": "categorical",
+          "psi": 0.0089,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0232,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.000212,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_LINGUA",
+          "type": "categorical",
+          "psi": 0.0074,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.043,
+          "ks_p_value": NaN,
+          "chi2_p_value": 1.8e-05,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q005",
+          "type": "numeric",
+          "psi": 0.0069,
+          "wasserstein_distance": 0.0553,
+          "tv_distance": NaN,
+          "ks_p_value": 0.341042,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_SIT_FUNC_ESC",
+          "type": "categorical",
+          "psi": 0.0063,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0015,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.729466,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_DEPENDENCIA_ADM_ESC",
+          "type": "categorical",
+          "psi": 0.0041,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0178,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.404793,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_NACIONALIDADE",
+          "type": "categorical",
+          "psi": 0.0033,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0086,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.088401,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ENSINO",
+          "type": "categorical",
+          "psi": 0.0012,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0024,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.380908,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_SEXO",
+          "type": "categorical",
+          "psi": 0.0003,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.009,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.370209,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_LOCALIZACAO_ESC",
+          "type": "categorical",
+          "psi": 0.0001,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0014,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.923249,
+          "severity": "Negligible"
+        }
+      ],
+      "mean_psi": 0.0164,
+      "max_psi": 0.0581,
+      "n_significant_features": 0,
+      "n_moderate_features": 0,
+      "mmd_rbf": 0.035719,
+      "domain_auc": {
+        "auc": 0.6357,
+        "n_source": 4000,
+        "n_target": 4000,
+        "features": [
+          "TP_FAIXA_ETARIA",
+          "TP_SEXO",
+          "TP_ESTADO_CIVIL",
+          "TP_COR_RACA",
+          "TP_NACIONALIDADE",
+          "TP_ST_CONCLUSAO",
+          "TP_ANO_CONCLUIU",
+          "TP_ESCOLA",
+          "TP_ENSINO",
+          "SG_UF_PROVA",
+          "TP_LINGUA",
+          "TP_DEPENDENCIA_ADM_ESC",
+          "TP_LOCALIZACAO_ESC",
+          "TP_SIT_FUNC_ESC",
+          "SG_UF_ESC",
+          "Q001",
+          "Q002",
+          "Q003",
+          "Q004",
+          "Q005",
+          "Q006",
+          "Q008",
+          "Q010",
+          "Q022",
+          "Q024",
+          "Q025"
+        ]
+      },
+      "target_shift": {
+        "source_mean": 519.957,
+        "target_mean": 536.076,
+        "standardized_mean_difference": 0.135,
+        "psi": 0.1239,
+        "wasserstein_distance": 16.6706,
+        "ks_p_value": 0.0
+      },
+      "source_year": 2020,
+      "target_year": 2021
+    },
+    "2020->2022": {
+      "features": [
+        {
+          "feature": "Q025",
+          "type": "categorical",
+          "psi": 0.0591,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0796,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_FAIXA_ETARIA",
+          "type": "numeric",
+          "psi": 0.0583,
+          "wasserstein_distance": 0.8096,
+          "tv_distance": NaN,
+          "ks_p_value": 0.0,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ESCOLA",
+          "type": "categorical",
+          "psi": 0.0532,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.1138,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ST_CONCLUSAO",
+          "type": "categorical",
+          "psi": 0.053,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.1138,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q006",
+          "type": "categorical",
+          "psi": 0.0486,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0729,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ANO_CONCLUIU",
+          "type": "numeric",
+          "psi": 0.0478,
+          "wasserstein_distance": 0.831,
+          "tv_distance": NaN,
+          "ks_p_value": 0.0,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "SG_UF_ESC",
+          "type": "categorical",
+          "psi": 0.0396,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0799,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.337764,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q002",
+          "type": "categorical",
+          "psi": 0.0273,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0681,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "SG_UF_PROVA",
+          "type": "categorical",
+          "psi": 0.0215,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.051,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.001285,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ESTADO_CIVIL",
+          "type": "categorical",
+          "psi": 0.0215,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0388,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_SIT_FUNC_ESC",
+          "type": "categorical",
+          "psi": 0.0202,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0053,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.055925,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q001",
+          "type": "categorical",
+          "psi": 0.0194,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0593,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q022",
+          "type": "categorical",
+          "psi": 0.0189,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0666,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q010",
+          "type": "categorical",
+          "psi": 0.0151,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0473,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q008",
+          "type": "categorical",
+          "psi": 0.0113,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0433,
+          "ks_p_value": NaN,
+          "chi2_p_value": 1.3e-05,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q004",
+          "type": "categorical",
+          "psi": 0.0103,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0426,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.000111,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q003",
+          "type": "categorical",
+          "psi": 0.0098,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0419,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.000203,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q024",
+          "type": "categorical",
+          "psi": 0.0097,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0321,
+          "ks_p_value": NaN,
+          "chi2_p_value": 8.8e-05,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q005",
+          "type": "numeric",
+          "psi": 0.0086,
+          "wasserstein_distance": 0.0755,
+          "tv_distance": NaN,
+          "ks_p_value": 0.466065,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_COR_RACA",
+          "type": "categorical",
+          "psi": 0.0083,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0422,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.000938,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_LINGUA",
+          "type": "categorical",
+          "psi": 0.0082,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0452,
+          "ks_p_value": NaN,
+          "chi2_p_value": 7e-06,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_DEPENDENCIA_ADM_ESC",
+          "type": "categorical",
+          "psi": 0.0064,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0383,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.202059,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_NACIONALIDADE",
+          "type": "categorical",
+          "psi": 0.002,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0064,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.299715,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_LOCALIZACAO_ESC",
+          "type": "categorical",
+          "psi": 0.0013,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.007,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.381863,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ENSINO",
+          "type": "categorical",
+          "psi": 0.0007,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0019,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.520046,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_SEXO",
+          "type": "categorical",
+          "psi": 0.0003,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.009,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.370209,
+          "severity": "Negligible"
+        }
+      ],
+      "mean_psi": 0.0223,
+      "max_psi": 0.0591,
+      "n_significant_features": 0,
+      "n_moderate_features": 0,
+      "mmd_rbf": 0.042725,
+      "domain_auc": {
+        "auc": 0.6476,
+        "n_source": 4000,
+        "n_target": 4000,
+        "features": [
+          "TP_FAIXA_ETARIA",
+          "TP_SEXO",
+          "TP_ESTADO_CIVIL",
+          "TP_COR_RACA",
+          "TP_NACIONALIDADE",
+          "TP_ST_CONCLUSAO",
+          "TP_ANO_CONCLUIU",
+          "TP_ESCOLA",
+          "TP_ENSINO",
+          "SG_UF_PROVA",
+          "TP_LINGUA",
+          "TP_DEPENDENCIA_ADM_ESC",
+          "TP_LOCALIZACAO_ESC",
+          "TP_SIT_FUNC_ESC",
+          "SG_UF_ESC",
+          "Q001",
+          "Q002",
+          "Q003",
+          "Q004",
+          "Q005",
+          "Q006",
+          "Q008",
+          "Q010",
+          "Q022",
+          "Q024",
+          "Q025"
+        ]
+      },
+      "target_shift": {
+        "source_mean": 519.957,
+        "target_mean": 543.065,
+        "standardized_mean_difference": 0.1936,
+        "psi": 0.0543,
+        "wasserstein_distance": 23.1102,
+        "ks_p_value": 0.0
+      },
+      "source_year": 2020,
+      "target_year": 2022
+    },
+    "2020->2023": {
+      "features": [
+        {
+          "feature": "Q025",
+          "type": "categorical",
+          "psi": 0.0616,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.081,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_FAIXA_ETARIA",
+          "type": "numeric",
+          "psi": 0.0575,
+          "wasserstein_distance": 0.6622,
+          "tv_distance": NaN,
+          "ks_p_value": 0.0,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "SG_UF_ESC",
+          "type": "categorical",
+          "psi": 0.0433,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0724,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.272072,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ST_CONCLUSAO",
+          "type": "categorical",
+          "psi": 0.0404,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0992,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ESCOLA",
+          "type": "categorical",
+          "psi": 0.0389,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0974,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ANO_CONCLUIU",
+          "type": "numeric",
+          "psi": 0.035,
+          "wasserstein_distance": 0.701,
+          "tv_distance": NaN,
+          "ks_p_value": 0.0,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q006",
+          "type": "categorical",
+          "psi": 0.0317,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0583,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q002",
+          "type": "categorical",
+          "psi": 0.0299,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0673,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "SG_UF_PROVA",
+          "type": "categorical",
+          "psi": 0.0215,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0518,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.001336,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q001",
+          "type": "categorical",
+          "psi": 0.0182,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0581,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q024",
+          "type": "categorical",
+          "psi": 0.0178,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0639,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_DEPENDENCIA_ADM_ESC",
+          "type": "categorical",
+          "psi": 0.0169,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0565,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.00768,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_SIT_FUNC_ESC",
+          "type": "categorical",
+          "psi": 0.0147,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0034,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.315176,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ESTADO_CIVIL",
+          "type": "categorical",
+          "psi": 0.0112,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.025,
+          "ks_p_value": NaN,
+          "chi2_p_value": 1.5e-05,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_COR_RACA",
+          "type": "categorical",
+          "psi": 0.0106,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0432,
+          "ks_p_value": NaN,
+          "chi2_p_value": 7.3e-05,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q022",
+          "type": "categorical",
+          "psi": 0.0095,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0452,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.000101,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_LINGUA",
+          "type": "categorical",
+          "psi": 0.0092,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.048,
+          "ks_p_value": NaN,
+          "chi2_p_value": 2e-06,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q003",
+          "type": "categorical",
+          "psi": 0.008,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0351,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.001365,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q004",
+          "type": "categorical",
+          "psi": 0.0059,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0321,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.012901,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q008",
+          "type": "categorical",
+          "psi": 0.005,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0264,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.015633,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ENSINO",
+          "type": "categorical",
+          "psi": 0.004,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0039,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.078833,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q005",
+          "type": "numeric",
+          "psi": 0.0028,
+          "wasserstein_distance": 0.0454,
+          "tv_distance": NaN,
+          "ks_p_value": 0.199361,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q010",
+          "type": "categorical",
+          "psi": 0.0021,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0157,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.268059,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_NACIONALIDADE",
+          "type": "categorical",
+          "psi": 0.0021,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0072,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.277327,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_SEXO",
+          "type": "categorical",
+          "psi": 0.001,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0156,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.116367,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_LOCALIZACAO_ESC",
+          "type": "categorical",
+          "psi": 0.0,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0003,
+          "ks_p_value": NaN,
+          "chi2_p_value": 1.0,
+          "severity": "Negligible"
+        }
+      ],
+      "mean_psi": 0.0192,
+      "max_psi": 0.0616,
+      "n_significant_features": 0,
+      "n_moderate_features": 0,
+      "mmd_rbf": 0.037419,
+      "domain_auc": {
+        "auc": 0.666,
+        "n_source": 4000,
+        "n_target": 4000,
+        "features": [
+          "TP_FAIXA_ETARIA",
+          "TP_SEXO",
+          "TP_ESTADO_CIVIL",
+          "TP_COR_RACA",
+          "TP_NACIONALIDADE",
+          "TP_ST_CONCLUSAO",
+          "TP_ANO_CONCLUIU",
+          "TP_ESCOLA",
+          "TP_ENSINO",
+          "SG_UF_PROVA",
+          "TP_LINGUA",
+          "TP_DEPENDENCIA_ADM_ESC",
+          "TP_LOCALIZACAO_ESC",
+          "TP_SIT_FUNC_ESC",
+          "SG_UF_ESC",
+          "Q001",
+          "Q002",
+          "Q003",
+          "Q004",
+          "Q005",
+          "Q006",
+          "Q008",
+          "Q010",
+          "Q022",
+          "Q024",
+          "Q025"
+        ]
+      },
+      "target_shift": {
+        "source_mean": 519.957,
+        "target_mean": 537.555,
+        "standardized_mean_difference": 0.1474,
+        "psi": 0.0335,
+        "wasserstein_distance": 17.6958,
+        "ks_p_value": 0.0
+      },
+      "source_year": 2020,
+      "target_year": 2023
+    },
+    "2021->2022": {
+      "features": [
+        {
+          "feature": "SG_UF_ESC",
+          "type": "categorical",
+          "psi": 0.0623,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0775,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.049499,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q006",
+          "type": "categorical",
+          "psi": 0.046,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0814,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "SG_UF_PROVA",
+          "type": "categorical",
+          "psi": 0.0124,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0448,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.229996,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q024",
+          "type": "categorical",
+          "psi": 0.0116,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0514,
+          "ks_p_value": NaN,
+          "chi2_p_value": 8e-06,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ANO_CONCLUIU",
+          "type": "numeric",
+          "psi": 0.0098,
+          "wasserstein_distance": 0.3614,
+          "tv_distance": NaN,
+          "ks_p_value": 0.000149,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ESTADO_CIVIL",
+          "type": "categorical",
+          "psi": 0.0081,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0206,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.000548,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ST_CONCLUSAO",
+          "type": "categorical",
+          "psi": 0.0076,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0434,
+          "ks_p_value": NaN,
+          "chi2_p_value": 7.9e-05,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ESCOLA",
+          "type": "categorical",
+          "psi": 0.0075,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.043,
+          "ks_p_value": NaN,
+          "chi2_p_value": 8.8e-05,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_SIT_FUNC_ESC",
+          "type": "categorical",
+          "psi": 0.0069,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0053,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.16128,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_DEPENDENCIA_ADM_ESC",
+          "type": "categorical",
+          "psi": 0.0068,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0349,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.133169,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_FAIXA_ETARIA",
+          "type": "numeric",
+          "psi": 0.0049,
+          "wasserstein_distance": 0.2396,
+          "tv_distance": NaN,
+          "ks_p_value": 0.020915,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q002",
+          "type": "categorical",
+          "psi": 0.0043,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0208,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.149708,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q010",
+          "type": "categorical",
+          "psi": 0.0039,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0256,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.044265,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_NACIONALIDADE",
+          "type": "categorical",
+          "psi": 0.0032,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0026,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.364055,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q001",
+          "type": "categorical",
+          "psi": 0.0023,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0194,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.567255,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q022",
+          "type": "categorical",
+          "psi": 0.0022,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.011,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.237454,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q005",
+          "type": "numeric",
+          "psi": 0.0018,
+          "wasserstein_distance": 0.0396,
+          "tv_distance": NaN,
+          "ks_p_value": 0.999176,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q004",
+          "type": "categorical",
+          "psi": 0.0017,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0174,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.504583,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_LOCALIZACAO_ESC",
+          "type": "categorical",
+          "psi": 0.0014,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0073,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.314767,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_COR_RACA",
+          "type": "categorical",
+          "psi": 0.0013,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0114,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.659493,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ENSINO",
+          "type": "categorical",
+          "psi": 0.0011,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0019,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.394395,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q003",
+          "type": "categorical",
+          "psi": 0.001,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.014,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.763834,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_LINGUA",
+          "type": "categorical",
+          "psi": 0.0005,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0112,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.268983,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_SEXO",
+          "type": "categorical",
+          "psi": 0.0002,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0074,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.46196,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q008",
+          "type": "categorical",
+          "psi": 0.0002,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0054,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.976343,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q025",
+          "type": "categorical",
+          "psi": 0.0001,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0028,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.646316,
+          "severity": "Negligible"
+        }
+      ],
+      "mean_psi": 0.008,
+      "max_psi": 0.0623,
+      "n_significant_features": 0,
+      "n_moderate_features": 0,
+      "mmd_rbf": 0.023819,
+      "domain_auc": {
+        "auc": 0.5817,
+        "n_source": 4000,
+        "n_target": 4000,
+        "features": [
+          "TP_FAIXA_ETARIA",
+          "TP_SEXO",
+          "TP_ESTADO_CIVIL",
+          "TP_COR_RACA",
+          "TP_NACIONALIDADE",
+          "TP_ST_CONCLUSAO",
+          "TP_ANO_CONCLUIU",
+          "TP_ESCOLA",
+          "TP_ENSINO",
+          "SG_UF_PROVA",
+          "TP_LINGUA",
+          "TP_DEPENDENCIA_ADM_ESC",
+          "TP_LOCALIZACAO_ESC",
+          "TP_SIT_FUNC_ESC",
+          "SG_UF_ESC",
+          "Q001",
+          "Q002",
+          "Q003",
+          "Q004",
+          "Q005",
+          "Q006",
+          "Q008",
+          "Q010",
+          "Q022",
+          "Q024",
+          "Q025"
+        ]
+      },
+      "target_shift": {
+        "source_mean": 535.796,
+        "target_mean": 543.065,
+        "standardized_mean_difference": 0.0659,
+        "psi": 0.0249,
+        "wasserstein_distance": 10.8744,
+        "ks_p_value": 4e-06
+      },
+      "source_year": 2021,
+      "target_year": 2022
+    },
+    "2021->2023": {
+      "features": [
+        {
+          "feature": "SG_UF_ESC",
+          "type": "categorical",
+          "psi": 0.048,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0689,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.274562,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q006",
+          "type": "categorical",
+          "psi": 0.0458,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0804,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q024",
+          "type": "categorical",
+          "psi": 0.0442,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.103,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_DEPENDENCIA_ADM_ESC",
+          "type": "categorical",
+          "psi": 0.0135,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0508,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.012869,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q010",
+          "type": "categorical",
+          "psi": 0.0124,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0546,
+          "ks_p_value": NaN,
+          "chi2_p_value": 3e-06,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "SG_UF_PROVA",
+          "type": "categorical",
+          "psi": 0.0114,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0402,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.334467,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_FAIXA_ETARIA",
+          "type": "numeric",
+          "psi": 0.0102,
+          "wasserstein_distance": 0.1306,
+          "tv_distance": NaN,
+          "ks_p_value": 0.14861,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q003",
+          "type": "categorical",
+          "psi": 0.0079,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0338,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.001462,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q008",
+          "type": "categorical",
+          "psi": 0.0069,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.026,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.002055,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q001",
+          "type": "categorical",
+          "psi": 0.0067,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0246,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.020144,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q002",
+          "type": "categorical",
+          "psi": 0.0065,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0284,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.024196,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q022",
+          "type": "categorical",
+          "psi": 0.0059,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0272,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.005458,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ST_CONCLUSAO",
+          "type": "categorical",
+          "psi": 0.0046,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.029,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.003404,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_NACIONALIDADE",
+          "type": "categorical",
+          "psi": 0.004,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0012,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.710207,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q004",
+          "type": "categorical",
+          "psi": 0.004,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0256,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.076733,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ANO_CONCLUIU",
+          "type": "numeric",
+          "psi": 0.0039,
+          "wasserstein_distance": 0.221,
+          "tv_distance": NaN,
+          "ks_p_value": 0.000295,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ESCOLA",
+          "type": "categorical",
+          "psi": 0.0034,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0266,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.013995,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_COR_RACA",
+          "type": "categorical",
+          "psi": 0.0026,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0136,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.266643,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ESTADO_CIVIL",
+          "type": "categorical",
+          "psi": 0.0026,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0084,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.165524,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q005",
+          "type": "numeric",
+          "psi": 0.002,
+          "wasserstein_distance": 0.047,
+          "tv_distance": NaN,
+          "ks_p_value": 0.496232,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_SIT_FUNC_ESC",
+          "type": "categorical",
+          "psi": 0.0015,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0026,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.752954,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_LINGUA",
+          "type": "categorical",
+          "psi": 0.0003,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0084,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.409789,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q025",
+          "type": "categorical",
+          "psi": 0.0002,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0042,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.478616,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_SEXO",
+          "type": "categorical",
+          "psi": 0.0,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0008,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.951049,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_LOCALIZACAO_ESC",
+          "type": "categorical",
+          "psi": 0.0,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0,
+          "ks_p_value": NaN,
+          "chi2_p_value": 1.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ENSINO",
+          "type": "categorical",
+          "psi": 0.0,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0001,
+          "ks_p_value": NaN,
+          "chi2_p_value": 1.0,
+          "severity": "Negligible"
+        }
+      ],
+      "mean_psi": 0.0096,
+      "max_psi": 0.048,
+      "n_significant_features": 0,
+      "n_moderate_features": 0,
+      "mmd_rbf": 0.023081,
+      "domain_auc": {
+        "auc": 0.6102,
+        "n_source": 4000,
+        "n_target": 4000,
+        "features": [
+          "TP_FAIXA_ETARIA",
+          "TP_SEXO",
+          "TP_ESTADO_CIVIL",
+          "TP_COR_RACA",
+          "TP_NACIONALIDADE",
+          "TP_ST_CONCLUSAO",
+          "TP_ANO_CONCLUIU",
+          "TP_ESCOLA",
+          "TP_ENSINO",
+          "SG_UF_PROVA",
+          "TP_LINGUA",
+          "TP_DEPENDENCIA_ADM_ESC",
+          "TP_LOCALIZACAO_ESC",
+          "TP_SIT_FUNC_ESC",
+          "SG_UF_ESC",
+          "Q001",
+          "Q002",
+          "Q003",
+          "Q004",
+          "Q005",
+          "Q006",
+          "Q008",
+          "Q010",
+          "Q022",
+          "Q024",
+          "Q025"
+        ]
+      },
+      "target_shift": {
+        "source_mean": 535.796,
+        "target_mean": 537.555,
+        "standardized_mean_difference": 0.016,
+        "psi": 0.0889,
+        "wasserstein_distance": 16.6931,
+        "ks_p_value": 0.0
+      },
+      "source_year": 2021,
+      "target_year": 2023
+    },
+    "2022->2023": {
+      "features": [
+        {
+          "feature": "Q006",
+          "type": "categorical",
+          "psi": 0.0361,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0662,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "SG_UF_ESC",
+          "type": "categorical",
+          "psi": 0.0285,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0538,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.596587,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q024",
+          "type": "categorical",
+          "psi": 0.0131,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0566,
+          "ks_p_value": NaN,
+          "chi2_p_value": 1e-06,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_FAIXA_ETARIA",
+          "type": "numeric",
+          "psi": 0.0129,
+          "wasserstein_distance": 0.217,
+          "tv_distance": NaN,
+          "ks_p_value": 0.003798,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "SG_UF_PROVA",
+          "type": "categorical",
+          "psi": 0.0074,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0316,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.862343,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q010",
+          "type": "categorical",
+          "psi": 0.0056,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0332,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.007436,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q022",
+          "type": "categorical",
+          "psi": 0.0056,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0312,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.00716,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ANO_CONCLUIU",
+          "type": "numeric",
+          "psi": 0.0055,
+          "wasserstein_distance": 0.2576,
+          "tv_distance": NaN,
+          "ks_p_value": 0.001701,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ESTADO_CIVIL",
+          "type": "categorical",
+          "psi": 0.0049,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0178,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.0157,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_DEPENDENCIA_ADM_ESC",
+          "type": "categorical",
+          "psi": 0.0045,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0188,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.288772,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q008",
+          "type": "categorical",
+          "psi": 0.0043,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0226,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.030234,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_NACIONALIDADE",
+          "type": "categorical",
+          "psi": 0.0041,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0022,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.661214,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q001",
+          "type": "categorical",
+          "psi": 0.004,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0244,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.192757,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q005",
+          "type": "numeric",
+          "psi": 0.0037,
+          "wasserstein_distance": 0.056,
+          "tv_distance": NaN,
+          "ks_p_value": 0.889652,
+          "chi2_p_value": NaN,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q003",
+          "type": "categorical",
+          "psi": 0.0032,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0226,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.149796,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_COR_RACA",
+          "type": "categorical",
+          "psi": 0.0031,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0108,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.179639,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ST_CONCLUSAO",
+          "type": "categorical",
+          "psi": 0.0024,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0186,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.048551,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q004",
+          "type": "categorical",
+          "psi": 0.0019,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0162,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.432166,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ESCOLA",
+          "type": "categorical",
+          "psi": 0.0014,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0186,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.172384,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_ENSINO",
+          "type": "categorical",
+          "psi": 0.0013,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.002,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.338459,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q002",
+          "type": "categorical",
+          "psi": 0.001,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.01,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.923594,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "Q025",
+          "type": "categorical",
+          "psi": 0.0004,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0054,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.358492,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_LINGUA",
+          "type": "categorical",
+          "psi": 0.0004,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0104,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.305119,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_SIT_FUNC_ESC",
+          "type": "categorical",
+          "psi": 0.0002,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.001,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.985224,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_LOCALIZACAO_ESC",
+          "type": "categorical",
+          "psi": 0.0001,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0019,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.828174,
+          "severity": "Negligible"
+        },
+        {
+          "feature": "TP_SEXO",
+          "type": "categorical",
+          "psi": 0.0,
+          "wasserstein_distance": NaN,
+          "tv_distance": 0.0024,
+          "ks_p_value": NaN,
+          "chi2_p_value": 0.821841,
+          "severity": "Negligible"
+        }
+      ],
+      "mean_psi": 0.006,
+      "max_psi": 0.0361,
+      "n_significant_features": 0,
+      "n_moderate_features": 0,
+      "mmd_rbf": 0.020625,
+      "domain_auc": {
+        "auc": 0.5759,
+        "n_source": 4000,
+        "n_target": 4000,
+        "features": [
+          "TP_FAIXA_ETARIA",
+          "TP_SEXO",
+          "TP_ESTADO_CIVIL",
+          "TP_COR_RACA",
+          "TP_NACIONALIDADE",
+          "TP_ST_CONCLUSAO",
+          "TP_ANO_CONCLUIU",
+          "TP_ESCOLA",
+          "TP_ENSINO",
+          "SG_UF_PROVA",
+          "TP_LINGUA",
+          "TP_DEPENDENCIA_ADM_ESC",
+          "TP_LOCALIZACAO_ESC",
+          "TP_SIT_FUNC_ESC",
+          "SG_UF_ESC",
+          "Q001",
+          "Q002",
+          "Q003",
+          "Q004",
+          "Q005",
+          "Q006",
+          "Q008",
+          "Q010",
+          "Q022",
+          "Q024",
+          "Q025"
+        ]
+      },
+      "target_shift": {
+        "source_mean": 541.887,
+        "target_mean": 537.555,
+        "standardized_mean_difference": -0.0369,
+        "psi": 0.0425,
+        "wasserstein_distance": 11.0112,
+        "ks_p_value": 0.0
+      },
+      "source_year": 2022,
+      "target_year": 2023
+    }
+  },
+  "profile": "development",
+  "config_fingerprint": "567c063a14d9e7b1",
+  "environment": {
+    "timestamp_utc": "2026-11-14T18:30:36Z",
+    "python": "3.15.0 (3.15.0-1.fc45.aarch64, Oct  9 2026, 00:00:00) [GCC 16.2.1 20260819 (Red Hat 16.2.1-2)]",
+    "platform": "Linux-7.2.12-402.asahi.fc45.aarch64+16k-aarch64-with-glibc2.44",
+    "machine": "aarch64",
+    "processor": "",
+    "cpu_count": 8,
+    "packages": {
+      "numpy": "2.5.4",
+      "pandas": "3.1.1",
+      "polars": "2.1.0",
+      "scipy": "1.18.1",
+      "sklearn": "1.9.1",
+      "duckdb": "2.0.0",
+      "lightgbm": "4.7.0",
+      "xgboost": "3.4.1",
+      "torch": "2.15.0+cpu",
+      "streamlit": "1.67.0",
+      "plotly": "7.1.0",
+      "pyarrow": "26.0.1"
+    },
+    "git_commit": "5dd27588981205b8a8a163cbb990c1dedf38b8d6",
+    "numpy_seed_global": 2147483648
+  },
+  "data_source": "real",
+  "peak_rss_mb": 1118.77
+}

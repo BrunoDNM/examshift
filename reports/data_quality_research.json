@@ -1,0 +1,1271 @@
+{
+  "profile": "research",
+  "editions": {
+    "quality_2018": {
+      "year": 2018,
+      "rows": 50000,
+      "columns": 46,
+      "duplicate_ids": 0,
+      "target": {
+        "non_null": 50000,
+        "mean": 533.052,
+        "std": 102.654
+      },
+      "secondary_target_mean": 530.837,
+      "missing_fraction": {
+        "TP_ENSINO": 0.30112,
+        "SG_UF_ESC": 0.66872,
+        "TP_DEPENDENCIA_ADM_ESC": 0.66872,
+        "TP_LOCALIZACAO_ESC": 0.66872,
+        "TP_SIT_FUNC_ESC": 0.66872,
+        "NU_NOTA_CH": 0.00246,
+        "NU_NOTA_LC": 0.00246,
+        "NU_NOTA_REDACAO": 0.00246,
+        "NU_NOTA_OBJ_AVG": 0.00246
+      },
+      "group_counts": {
+        "NO_REGIAO": {
+          "Sudeste": 18127,
+          "Nordeste": 16903,
+          "Norte": 5745,
+          "Sul": 5287,
+          "Centro-Oeste": 3938
+        },
+        "INCOME_TIER": {
+          "Low": 31936,
+          "Medium": 13923,
+          "High": 4141
+        },
+        "PARENTAL_EDU_TIER": {
+          "Medium": 24170,
+          "Low": 14162,
+          "High": 10658,
+          "Unknown": 1010
+        },
+        "NO_ESCOLA": {
+          "N\u00e3o informado": 34038,
+          "P\u00fablica": 12220,
+          "Privada": 3621,
+          "Exterior": 121
+        },
+        "NO_DEPENDENCIA_ESC": {
+          "Unknown": 33436,
+          "Estadual": 12219,
+          "Privada": 3624,
+          "Federal": 601,
+          "Municipal": 120
+        },
+        "NO_LOCALIZACAO_ESC": {
+          "Unknown": 33436,
+          "Urbana": 16033,
+          "Rural": 531
+        },
+        "UF_PROVA": {
+          "SP": 8333,
+          "MG": 5368,
+          "BA": 3779,
+          "RJ": 3393,
+          "CE": 2818,
+          "PE": 2806,
+          "PA": 2780,
+          "RS": 2140,
+          "PR": 2082,
+          "MA": 2052,
+          "GO": 1630,
+          "PB": 1512,
+          "RN": 1205,
+          "PI": 1194,
+          "AM": 1069,
+          "SC": 1065,
+          "ES": 1033,
+          "DF": 957,
+          "AL": 812,
+          "MT": 767,
+          "SE": 725,
+          "MS": 584,
+          "RO": 570,
+          "TO": 494,
+          "AC": 356,
+          "AP": 352,
+          "RR": 124
+        }
+      },
+      "numeric_summary": {
+        "NU_NOTA_MT": {
+          "count": 50000,
+          "mean": 533.052,
+          "std": 102.654,
+          "min": 363.9,
+          "p01": 379.1,
+          "p25": 453.1,
+          "median": 514.0,
+          "p75": 597.4,
+          "p99": 800.0,
+          "max": 996.1
+        },
+        "NU_NOTA_OBJ_AVG": {
+          "count": 49877,
+          "mean": 530.837,
+          "std": 68.381,
+          "min": 196.9,
+          "p01": 413.85,
+          "p25": 479.35,
+          "median": 522.075,
+          "p75": 573.2,
+          "p99": 709.25,
+          "max": 825.725
+        },
+        "TP_FAIXA_ETARIA": {
+          "count": 50000,
+          "mean": 5.734,
+          "std": 3.812,
+          "min": 1.0,
+          "p01": 1.0,
+          "p25": 3.0,
+          "median": 4.0,
+          "p75": 8.0,
+          "p99": 16.0,
+          "max": 20.0
+        },
+        "Q005": {
+          "count": 50000,
+          "mean": 3.92,
+          "std": 1.487,
+          "min": 1.0,
+          "p01": 1.0,
+          "p25": 3.0,
+          "median": 4.0,
+          "p75": 5.0,
+          "p99": 9.0,
+          "max": 20.0
+        }
+      },
+      "notes": [
+        "Group counts are descriptive and are not used for model selection.",
+        "No personally identifying information is included in this report."
+      ]
+    },
+    "quality_2020": {
+      "year": 2020,
+      "rows": 50000,
+      "columns": 46,
+      "duplicate_ids": 0,
+      "target": {
+        "non_null": 50000,
+        "mean": 519.896,
+        "std": 117.773
+      },
+      "secondary_target_mean": 513.068,
+      "missing_fraction": {
+        "TP_ENSINO": 0.64716,
+        "SG_UF_ESC": 0.76006,
+        "TP_DEPENDENCIA_ADM_ESC": 0.76006,
+        "TP_LOCALIZACAO_ESC": 0.76006,
+        "TP_SIT_FUNC_ESC": 0.76006,
+        "Q001": 0.01232,
+        "Q002": 0.01232,
+        "Q003": 0.01232,
+        "Q004": 0.01232,
+        "Q005": 0.01232,
+        "Q006": 0.01232,
+        "Q008": 0.01232,
+        "Q010": 0.01232,
+        "Q022": 0.01232,
+        "Q024": 0.01232,
+        "Q025": 0.01232,
+        "NU_NOTA_CH": 0.00244,
+        "NU_NOTA_LC": 0.00244,
+        "NU_NOTA_REDACAO": 0.00244,
+        "NU_NOTA_OBJ_AVG": 0.00244
+      },
+      "group_counts": {
+        "NO_REGIAO": {
+          "Nordeste": 18155,
+          "Sudeste": 16641,
+          "Norte": 5937,
+          "Sul": 5181,
+          "Centro-Oeste": 4086
+        },
+        "INCOME_TIER": {
+          "Low": 33239,
+          "Medium": 12265,
+          "High": 3880,
+          "Unknown": 616
+        },
+        "PARENTAL_EDU_TIER": {
+          "Medium": 23768,
+          "High": 12709,
+          "Low": 12105,
+          "Unknown": 1418
+        },
+        "NO_ESCOLA": {
+          "N\u00e3o informado": 31805,
+          "P\u00fablica": 14557,
+          "Privada": 3638
+        },
+        "NO_DEPENDENCIA_ESC": {
+          "Unknown": 38003,
+          "Estadual": 7127,
+          "Privada": 3967,
+          "Federal": 815,
+          "Municipal": 88
+        },
+        "NO_LOCALIZACAO_ESC": {
+          "Unknown": 38003,
+          "Urbana": 11669,
+          "Rural": 328
+        },
+        "UF_PROVA": {
+          "SP": 7405,
+          "MG": 4904,
+          "BA": 4107,
+          "RJ": 3433,
+          "PA": 3087,
+          "CE": 2965,
+          "PE": 2829,
+          "MA": 2211,
+          "RS": 2161,
+          "PR": 2072,
+          "GO": 1671,
+          "PB": 1646,
+          "RN": 1294,
+          "PI": 1235,
+          "DF": 1074,
+          "AM": 1071,
+          "AL": 1053,
+          "SC": 948,
+          "ES": 899,
+          "SE": 815,
+          "MT": 718,
+          "MS": 623,
+          "TO": 468,
+          "RO": 419,
+          "AP": 391,
+          "AC": 374,
+          "RR": 127
+        }
+      },
+      "numeric_summary": {
+        "NU_NOTA_MT": {
+          "count": 50000,
+          "mean": 519.896,
+          "std": 117.773,
+          "min": 327.1,
+          "p01": 336.0,
+          "p25": 423.9,
+          "median": 503.2,
+          "p75": 601.9,
+          "p99": 831.401,
+          "max": 975.0
+        },
+        "NU_NOTA_OBJ_AVG": {
+          "count": 49878,
+          "mean": 513.068,
+          "std": 80.141,
+          "min": 181.025,
+          "p01": 375.344,
+          "p25": 450.675,
+          "median": 503.212,
+          "p75": 567.325,
+          "p99": 717.002,
+          "max": 809.15
+        },
+        "TP_FAIXA_ETARIA": {
+          "count": 50000,
+          "mean": 5.707,
+          "std": 3.813,
+          "min": 1.0,
+          "p01": 2.0,
+          "p25": 3.0,
+          "median": 4.0,
+          "p75": 8.0,
+          "p99": 16.0,
+          "max": 20.0
+        },
+        "Q005": {
+          "count": 49384,
+          "mean": 3.768,
+          "std": 1.414,
+          "min": 1.0,
+          "p01": 1.0,
+          "p25": 3.0,
+          "median": 4.0,
+          "p75": 4.0,
+          "p99": 8.0,
+          "max": 20.0
+        }
+      },
+      "notes": [
+        "Group counts are descriptive and are not used for model selection.",
+        "No personally identifying information is included in this report."
+      ]
+    },
+    "quality_2021": {
+      "year": 2021,
+      "rows": 50000,
+      "columns": 46,
+      "duplicate_ids": 0,
+      "target": {
+        "non_null": 50000,
+        "mean": 534.61,
+        "std": 111.645
+      },
+      "secondary_target_mean": 514.521,
+      "missing_fraction": {
+        "TP_ENSINO": 0.55852,
+        "SG_UF_ESC": 0.6805,
+        "TP_DEPENDENCIA_ADM_ESC": 0.6805,
+        "TP_LOCALIZACAO_ESC": 0.6805,
+        "TP_SIT_FUNC_ESC": 0.6805,
+        "NU_NOTA_CH": 0.0028,
+        "NU_NOTA_LC": 0.0028,
+        "NU_NOTA_REDACAO": 0.0028,
+        "NU_NOTA_OBJ_AVG": 0.0028
+      },
+      "group_counts": {
+        "NO_REGIAO": {
+          "Nordeste": 17623,
+          "Sudeste": 17236,
+          "Sul": 5485,
+          "Norte": 5332,
+          "Centro-Oeste": 4324
+        },
+        "INCOME_TIER": {
+          "Low": 30505,
+          "Medium": 13940,
+          "High": 5555
+        },
+        "PARENTAL_EDU_TIER": {
+          "Medium": 23786,
+          "High": 15354,
+          "Low": 10114,
+          "Unknown": 746
+        },
+        "NO_ESCOLA": {
+          "N\u00e3o informado": 27483,
+          "P\u00fablica": 17755,
+          "Privada": 4762
+        },
+        "NO_DEPENDENCIA_ESC": {
+          "Unknown": 34025,
+          "Estadual": 9505,
+          "Privada": 5238,
+          "Federal": 1086,
+          "Municipal": 146
+        },
+        "NO_LOCALIZACAO_ESC": {
+          "Unknown": 34025,
+          "Urbana": 15476,
+          "Rural": 499
+        },
+        "UF_PROVA": {
+          "SP": 7785,
+          "MG": 4880,
+          "BA": 3920,
+          "RJ": 3610,
+          "CE": 3239,
+          "PE": 2863,
+          "PA": 2719,
+          "RS": 2260,
+          "PR": 2116,
+          "MA": 1923,
+          "GO": 1901,
+          "PB": 1470,
+          "RN": 1269,
+          "PI": 1240,
+          "SC": 1109,
+          "DF": 1087,
+          "AM": 1084,
+          "ES": 961,
+          "AL": 873,
+          "SE": 826,
+          "MT": 767,
+          "MS": 569,
+          "TO": 418,
+          "RO": 378,
+          "AP": 328,
+          "AC": 298,
+          "RR": 107
+        }
+      },
+      "numeric_summary": {
+        "NU_NOTA_MT": {
+          "count": 50000,
+          "mean": 534.61,
+          "std": 111.645,
+          "min": 311.4,
+          "p01": 367.4,
+          "p25": 443.475,
+          "median": 513.0,
+          "p75": 613.8,
+          "p99": 820.902,
+          "max": 953.1
+        },
+        "NU_NOTA_OBJ_AVG": {
+          "count": 49860,
+          "mean": 514.521,
+          "std": 80.243,
+          "min": 196.6,
+          "p01": 383.265,
+          "p25": 451.275,
+          "median": 502.975,
+          "p75": 567.95,
+          "p99": 719.895,
+          "max": 827.8
+        },
+        "TP_FAIXA_ETARIA": {
+          "count": 50000,
+          "mean": 5.104,
+          "std": 3.575,
+          "min": 1.0,
+          "p01": 2.0,
+          "p25": 3.0,
+          "median": 4.0,
+          "p75": 6.0,
+          "p99": 16.0,
+          "max": 20.0
+        },
+        "Q005": {
+          "count": 50000,
+          "mean": 3.759,
+          "std": 1.341,
+          "min": 1.0,
+          "p01": 1.0,
+          "p25": 3.0,
+          "median": 4.0,
+          "p75": 4.0,
+          "p99": 8.0,
+          "max": 20.0
+        }
+      },
+      "notes": [
+        "Group counts are descriptive and are not used for model selection.",
+        "No personally identifying information is included in this report."
+      ]
+    },
+    "quality_2022": {
+      "year": 2022,
+      "rows": 50000,
+      "columns": 46,
+      "duplicate_ids": 0,
+      "target": {
+        "non_null": 50000,
+        "mean": 542.024,
+        "std": 117.586
+      },
+      "secondary_target_mean": 522.571,
+      "missing_fraction": {
+        "TP_ENSINO": 0.51428,
+        "SG_UF_ESC": 0.64366,
+        "TP_DEPENDENCIA_ADM_ESC": 0.64366,
+        "TP_LOCALIZACAO_ESC": 0.64366,
+        "TP_SIT_FUNC_ESC": 0.64366,
+        "NU_NOTA_CH": 0.00268,
+        "NU_NOTA_LC": 0.00268,
+        "NU_NOTA_REDACAO": 0.00268,
+        "NU_NOTA_OBJ_AVG": 0.00268
+      },
+      "group_counts": {
+        "NO_REGIAO": {
+          "Nordeste": 17894,
+          "Sudeste": 16976,
+          "Norte": 5533,
+          "Sul": 5390,
+          "Centro-Oeste": 4207
+        },
+        "INCOME_TIER": {
+          "Low": 31544,
+          "Medium": 13384,
+          "High": 5072
+        },
+        "PARENTAL_EDU_TIER": {
+          "Medium": 24329,
+          "High": 15106,
+          "Low": 9541,
+          "Unknown": 1024
+        },
+        "NO_ESCOLA": {
+          "N\u00e3o informado": 25235,
+          "P\u00fablica": 19704,
+          "Privada": 5061
+        },
+        "NO_DEPENDENCIA_ESC": {
+          "Unknown": 32183,
+          "Estadual": 11209,
+          "Privada": 5294,
+          "Federal": 1183,
+          "Municipal": 131
+        },
+        "NO_LOCALIZACAO_ESC": {
+          "Unknown": 32183,
+          "Urbana": 17239,
+          "Rural": 578
+        },
+        "UF_PROVA": {
+          "SP": 7866,
+          "MG": 4555,
+          "BA": 3891,
+          "RJ": 3660,
+          "CE": 3424,
+          "PA": 2958,
+          "PE": 2638,
+          "RS": 2231,
+          "PR": 2068,
+          "MA": 1928,
+          "GO": 1801,
+          "PB": 1556,
+          "RN": 1340,
+          "PI": 1236,
+          "SC": 1091,
+          "DF": 1028,
+          "AM": 968,
+          "AL": 966,
+          "SE": 915,
+          "ES": 895,
+          "MT": 750,
+          "MS": 628,
+          "RO": 432,
+          "TO": 413,
+          "AC": 334,
+          "AP": 320,
+          "RR": 108
+        }
+      },
+      "numeric_summary": {
+        "NU_NOTA_MT": {
+          "count": 50000,
+          "mean": 542.024,
+          "std": 117.586,
+          "min": 336.8,
+          "p01": 354.3,
+          "p25": 447.2,
+          "median": 527.6,
+          "p75": 621.6,
+          "p99": 850.601,
+          "max": 981.7
+        },
+        "NU_NOTA_OBJ_AVG": {
+          "count": 49866,
+          "mean": 522.571,
+          "std": 74.133,
+          "min": 185.125,
+          "p01": 387.608,
+          "p25": 467.75,
+          "median": 514.825,
+          "p75": 569.7,
+          "p99": 716.834,
+          "max": 801.175
+        },
+        "TP_FAIXA_ETARIA": {
+          "count": 50000,
+          "mean": 4.829,
+          "std": 3.389,
+          "min": 1.0,
+          "p01": 2.0,
+          "p25": 3.0,
+          "median": 3.0,
+          "p75": 6.0,
+          "p99": 15.0,
+          "max": 20.0
+        },
+        "Q005": {
+          "count": 50000,
+          "mean": 3.759,
+          "std": 1.352,
+          "min": 1.0,
+          "p01": 1.0,
+          "p25": 3.0,
+          "median": 4.0,
+          "p75": 4.0,
+          "p99": 8.0,
+          "max": 20.0
+        }
+      },
+      "notes": [
+        "Group counts are descriptive and are not used for model selection.",
+        "No personally identifying information is included in this report."
+      ]
+    },
+    "quality_2023": {
+      "year": 2023,
+      "rows": 50000,
+      "columns": 46,
+      "duplicate_ids": 0,
+      "target": {
+        "non_null": 50000,
+        "mean": 535.012,
+        "std": 126.794
+      },
+      "secondary_target_mean": 520.732,
+      "missing_fraction": {
+        "TP_ENSINO": 0.52124,
+        "SG_UF_ESC": 0.66412,
+        "TP_DEPENDENCIA_ADM_ESC": 0.66412,
+        "TP_LOCALIZACAO_ESC": 0.66412,
+        "TP_SIT_FUNC_ESC": 0.66412,
+        "NU_NOTA_CH": 0.00392,
+        "NU_NOTA_LC": 0.00392,
+        "NU_NOTA_REDACAO": 0.00392,
+        "NU_NOTA_OBJ_AVG": 0.00392
+      },
+      "group_counts": {
+        "NO_REGIAO": {
+          "Nordeste": 18448,
+          "Sudeste": 16580,
+          "Norte": 5522,
+          "Sul": 5370,
+          "Centro-Oeste": 4080
+        },
+        "INCOME_TIER": {
+          "Low": 32428,
+          "Medium": 12772,
+          "High": 4800
+        },
+        "PARENTAL_EDU_TIER": {
+          "Medium": 24256,
+          "High": 14573,
+          "Low": 10063,
+          "Unknown": 1108
+        },
+        "NO_ESCOLA": {
+          "N\u00e3o informado": 25527,
+          "P\u00fablica": 19240,
+          "Privada": 5233
+        },
+        "NO_DEPENDENCIA_ESC": {
+          "Unknown": 33206,
+          "Estadual": 10542,
+          "Privada": 5086,
+          "Federal": 1031,
+          "Municipal": 135
+        },
+        "NO_LOCALIZACAO_ESC": {
+          "Unknown": 33206,
+          "Urbana": 16205,
+          "Rural": 589
+        },
+        "UF_PROVA": {
+          "SP": 7592,
+          "MG": 4576,
+          "BA": 4162,
+          "RJ": 3501,
+          "CE": 3198,
+          "PA": 2914,
+          "PE": 2795,
+          "MA": 2123,
+          "PR": 2119,
+          "RS": 2112,
+          "GO": 1706,
+          "PB": 1629,
+          "RN": 1387,
+          "PI": 1237,
+          "SC": 1139,
+          "AL": 1096,
+          "DF": 1032,
+          "AM": 1022,
+          "ES": 911,
+          "SE": 821,
+          "MT": 764,
+          "MS": 578,
+          "RO": 418,
+          "TO": 396,
+          "AP": 356,
+          "AC": 295,
+          "RR": 121
+        }
+      },
+      "numeric_summary": {
+        "NU_NOTA_MT": {
+          "count": 50000,
+          "mean": 535.012,
+          "std": 126.794,
+          "min": 328.2,
+          "p01": 335.6,
+          "p25": 428.4,
+          "median": 520.0,
+          "p75": 629.1,
+          "p99": 839.601,
+          "max": 958.6
+        },
+        "NU_NOTA_OBJ_AVG": {
+          "count": 49804,
+          "mean": 520.732,
+          "std": 80.711,
+          "min": 184.575,
+          "p01": 368.327,
+          "p25": 460.075,
+          "median": 514.112,
+          "p75": 575.881,
+          "p99": 718.749,
+          "max": 816.1
+        },
+        "TP_FAIXA_ETARIA": {
+          "count": 50000,
+          "mean": 5.058,
+          "std": 3.558,
+          "min": 1.0,
+          "p01": 2.0,
+          "p25": 3.0,
+          "median": 3.0,
+          "p75": 6.0,
+          "p99": 16.0,
+          "max": 20.0
+        },
+        "Q005": {
+          "count": 50000,
+          "mean": 3.702,
+          "std": 1.376,
+          "min": 1.0,
+          "p01": 1.0,
+          "p25": 3.0,
+          "median": 4.0,
+          "p75": 4.0,
+          "p99": 8.0,
+          "max": 20.0
+        }
+      },
+      "notes": [
+        "Group counts are descriptive and are not used for model selection.",
+        "No personally identifying information is included in this report."
+      ]
+    }
+  },
+  "manifest": {
+    "official_page": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem",
+    "generated_at_utc": "2026-11-14T18:22:32Z",
+    "editions": [
+      {
+        "year": 2018,
+        "status": "available",
+        "format": "monolithic_csv",
+        "files": [
+          "microdados_enem_2018/DADOS/MICRODADOS_ENEM_2018.csv"
+        ],
+        "sizes_bytes": {
+          "microdados_enem_2018/DADOS/MICRODADOS_ENEM_2018.csv": 2593177261
+        },
+        "sha256": {
+          "microdados_enem_2018/DADOS/MICRODADOS_ENEM_2018.csv": "f42e947a42b9144ac1c94a0ed504ce3a742b445c8b4d81738044bbe1cea1614a"
+        },
+        "note": "Individual-level microdata with pre-exam and score fields.",
+        "official_page": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem"
+      },
+      {
+        "year": 2019,
+        "status": "missing",
+        "format": "none",
+        "files": [],
+        "sizes_bytes": {},
+        "sha256": {},
+        "note": "Edition is not part of the local collection and is documented as a gap.",
+        "official_page": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem"
+      },
+      {
+        "year": 2020,
+        "status": "available",
+        "format": "monolithic_csv",
+        "files": [
+          "microdados_enem_2020/DADOS/MICRODADOS_ENEM_2020.csv"
+        ],
+        "sizes_bytes": {
+          "microdados_enem_2020/DADOS/MICRODADOS_ENEM_2020.csv": 2024556838
+        },
+        "sha256": {
+          "microdados_enem_2020/DADOS/MICRODADOS_ENEM_2020.csv": "beaae01541b8191b503fa86a40d356dac556151b84cbe241936a3cbb75c5ad76"
+        },
+        "note": "Individual-level microdata with pre-exam and score fields.",
+        "official_page": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem"
+      },
+      {
+        "year": 2021,
+        "status": "available",
+        "format": "monolithic_csv",
+        "files": [
+          "microdados_enem_2021/DADOS/MICRODADOS_ENEM_2021.csv"
+        ],
+        "sizes_bytes": {
+          "microdados_enem_2021/DADOS/MICRODADOS_ENEM_2021.csv": 1507939871
+        },
+        "sha256": {
+          "microdados_enem_2021/DADOS/MICRODADOS_ENEM_2021.csv": "84c1106219d195e458875be8e454d24cafc6424aeabea00a331bdd5cc5ac95d4"
+        },
+        "note": "Individual-level microdata with pre-exam and score fields.",
+        "official_page": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem"
+      },
+      {
+        "year": 2022,
+        "status": "available",
+        "format": "monolithic_csv",
+        "files": [
+          "microdados_enem_2022/DADOS/MICRODADOS_ENEM_2022.csv"
+        ],
+        "sizes_bytes": {
+          "microdados_enem_2022/DADOS/MICRODADOS_ENEM_2022.csv": 1568153861
+        },
+        "sha256": {
+          "microdados_enem_2022/DADOS/MICRODADOS_ENEM_2022.csv": "37df472a1f9b791eef4ebcdbb42dd75cc0bdbc09efba7ec724892c3b257c5d28"
+        },
+        "note": "Individual-level microdata with pre-exam and score fields.",
+        "official_page": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem"
+      },
+      {
+        "year": 2023,
+        "status": "available",
+        "format": "monolithic_csv",
+        "files": [
+          "microdados_enem_2023/DADOS/MICRODADOS_ENEM_2023.csv"
+        ],
+        "sizes_bytes": {
+          "microdados_enem_2023/DADOS/MICRODADOS_ENEM_2023.csv": 1777162429
+        },
+        "sha256": {
+          "microdados_enem_2023/DADOS/MICRODADOS_ENEM_2023.csv": "c8b1fae0a97b6ac826d950d16696efa3d89c133b0165128aadd2997c2315b666"
+        },
+        "note": "Individual-level microdata with pre-exam and score fields.",
+        "official_page": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem"
+      },
+      {
+        "year": 2024,
+        "status": "available_aggregate_only",
+        "format": "split_csv",
+        "files": [
+          "microdados_enem_2024/DADOS/PARTICIPANTES_2024.csv",
+          "microdados_enem_2024/DADOS/RESULTADOS_2024.csv"
+        ],
+        "sizes_bytes": {
+          "microdados_enem_2024/DADOS/PARTICIPANTES_2024.csv": 462022669,
+          "microdados_enem_2024/DADOS/RESULTADOS_2024.csv": 1683449589
+        },
+        "sha256": {
+          "microdados_enem_2024/DADOS/PARTICIPANTES_2024.csv": "def5912e7ce8415f05b029a4dbd683a6a54bc35de897c90010d11e6481701458",
+          "microdados_enem_2024/DADOS/RESULTADOS_2024.csv": "6fc3469bb7b67b02840f0d073021ce58358cb68ef896feb017fd5730cb97b49d"
+        },
+        "note": "PARTICIPANTES and RESULTADOS are not linkable at the individual level (NU_SEQUENCIAL is not NU_INSCRICAO). Aggregate use only.",
+        "official_page": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem"
+      },
+      {
+        "year": 2025,
+        "status": "available_aggregate_only",
+        "format": "split_csv",
+        "files": [
+          "microdados_enem_2025/DADOS/PARTICIPANTES_2025.csv",
+          "microdados_enem_2025/DADOS/RESULTADOS_2025.csv"
+        ],
+        "sizes_bytes": {
+          "microdados_enem_2025/DADOS/PARTICIPANTES_2025.csv": 513113794,
+          "microdados_enem_2025/DADOS/RESULTADOS_2025.csv": 2115499721
+        },
+        "sha256": {
+          "microdados_enem_2025/DADOS/PARTICIPANTES_2025.csv": "3c06b33d9a618175c4736b464e9f9d278154ff97a3729ee64c19c71e078d1586",
+          "microdados_enem_2025/DADOS/RESULTADOS_2025.csv": "5df5ebed6395a3e69e3dc3b3c9731930312597318ff4dfc178b136514796803d"
+        },
+        "note": "PARTICIPANTES and RESULTADOS are not linkable at the individual level (NU_SEQUENCIAL is not NU_INSCRICAO). Aggregate use only.",
+        "official_page": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enem"
+      }
+    ],
+    "archives": [
+      {
+        "path": "microdados_enem_2025.zip",
+        "size_bytes": 1035674693,
+        "sha256": "b8d3e72cbf387ee08f18d552367005429017d43eea1f6d4b9bafe1d83a116071"
+      }
+    ],
+    "notes": [
+      "SHA-256 hashes are of local artifacts, not official published checksums.",
+      "2019 is absent from the local collection.",
+      "2024 and 2025 are aggregate-only because the public files cannot be linked.",
+      "2025 was available locally as a ZIP previously downloaded from the official source."
+    ]
+  },
+  "feature_catalog": {
+    "individual_years": [
+      2018,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "aggregate_only_years": [
+      2024,
+      2025
+    ],
+    "n_predictors": 26,
+    "features": [
+      "TP_FAIXA_ETARIA",
+      "TP_SEXO",
+      "TP_ESTADO_CIVIL",
+      "TP_COR_RACA",
+      "TP_NACIONALIDADE",
+      "TP_ST_CONCLUSAO",
+      "TP_ANO_CONCLUIU",
+      "TP_ESCOLA",
+      "TP_ENSINO",
+      "SG_UF_PROVA",
+      "TP_LINGUA",
+      "TP_DEPENDENCIA_ADM_ESC",
+      "TP_LOCALIZACAO_ESC",
+      "TP_SIT_FUNC_ESC",
+      "SG_UF_ESC",
+      "Q001",
+      "Q002",
+      "Q003",
+      "Q004",
+      "Q005",
+      "Q006",
+      "Q008",
+      "Q010",
+      "Q022",
+      "Q024",
+      "Q025"
+    ],
+    "coding_notes": {
+      "TP_ESTADO_CIVIL": "2018 raw 0=Solteiro; 2020+ raw 0=N\u00e3o informado. Harmonized to 0=unknown,1=single,2=married,3=divorced,4=widowed.",
+      "TP_ESCOLA": "2018 raw 3=Exterior,4=Privada; 2020+ raw 3=Privada,4=Exterior. Harmonized to 1=not informed,2=public,3=private,4=exterior.",
+      "TP_ENSINO": "Missingness differs substantially across editions; missing is an explicit Unknown category.",
+      "Q024": "Present in 2018-2023; absent from 2024/2025 PARTICIPANTES.",
+      "Q025": "Present in 2018-2023; absent from 2024/2025 PARTICIPANTES."
+    },
+    "timing": {
+      "TP_FAIXA_ETARIA": "registration/pre-exam",
+      "TP_SEXO": "registration/pre-exam",
+      "TP_ESTADO_CIVIL": "registration/pre-exam",
+      "TP_COR_RACA": "registration/pre-exam",
+      "TP_NACIONALIDADE": "registration/pre-exam",
+      "TP_ST_CONCLUSAO": "registration/pre-exam",
+      "TP_ANO_CONCLUIU": "registration/pre-exam",
+      "TP_ESCOLA": "registration/pre-exam",
+      "TP_ENSINO": "registration/pre-exam",
+      "SG_UF_PROVA": "registration/pre-exam",
+      "TP_LINGUA": "registration/pre-exam",
+      "TP_DEPENDENCIA_ADM_ESC": "registration/pre-exam school context",
+      "TP_LOCALIZACAO_ESC": "registration/pre-exam school context",
+      "TP_SIT_FUNC_ESC": "registration/pre-exam school context",
+      "SG_UF_ESC": "registration/pre-exam school context",
+      "Q001": "pre-exam socioeconomic questionnaire",
+      "Q002": "pre-exam socioeconomic questionnaire",
+      "Q003": "pre-exam socioeconomic questionnaire",
+      "Q004": "pre-exam socioeconomic questionnaire",
+      "Q005": "pre-exam socioeconomic questionnaire",
+      "Q006": "pre-exam socioeconomic questionnaire",
+      "Q008": "pre-exam socioeconomic questionnaire",
+      "Q010": "pre-exam socioeconomic questionnaire",
+      "Q022": "pre-exam socioeconomic questionnaire",
+      "Q024": "pre-exam socioeconomic questionnaire",
+      "Q025": "pre-exam socioeconomic questionnaire"
+    }
+  },
+  "feature_availability": [
+    {
+      "feature": "TP_FAIXA_ETARIA",
+      "timing": "registration/pre-exam",
+      "coding_note": "",
+      "2018": "yes",
+      "2020": "yes",
+      "2021": "yes",
+      "2022": "yes",
+      "2023": "yes",
+      "2024": "no_individual_linkage",
+      "2025": "no_individual_linkage"
+    },
+    {
+      "feature": "TP_SEXO",
+      "timing": "registration/pre-exam",
+      "coding_note": "",
+      "2018": "yes",
+      "2020": "yes",
+      "2021": "yes",
+      "2022": "yes",
+      "2023": "yes",
+      "2024": "no_individual_linkage",
+      "2025": "no_individual_linkage"
+    },
+    {
+      "feature": "TP_ESTADO_CIVIL",
+      "timing": "registration/pre-exam",
+      "coding_note": "2018 raw 0=Solteiro; 2020+ raw 0=N\u00e3o informado. Harmonized to 0=unknown,1=single,2=married,3=divorced,4=widowed.",
+      "2018": "yes",
+      "2020": "yes",
+      "2021": "yes",
+      "2022": "yes",
+      "2023": "yes",
+      "2024": "no_individual_linkage",
+      "2025": "no_individual_linkage"
+    },
+    {
+      "feature": "TP_COR_RACA",
+      "timing": "registration/pre-exam",
+      "coding_note": "",
+      "2018": "yes",
+      "2020": "yes",
+      "2021": "yes",
+      "2022": "yes",
+      "2023": "yes",
+      "2024": "no_individual_linkage",
+      "2025": "no_individual_linkage"
+    },
+    {
+      "feature": "TP_NACIONALIDADE",
+      "timing": "registration/pre-exam",
+      "coding_note": "",
+      "2018": "yes",
+      "2020": "yes",
+      "2021": "yes",
+      "2022": "yes",
+      "2023": "yes",
+      "2024": "no_individual_linkage",
+      "2025": "no_individual_linkage"
+    },
+    {
+      "feature": "TP_ST_CONCLUSAO",
+      "timing": "registration/pre-exam",
+      "coding_note": "",
+      "2018": "yes",
+      "2020": "yes",
+      "2021": "yes",
+      "2022": "yes",
+      "2023": "yes",
+      "2024": "no_individual_linkage",
+      "2025": "no_individual_linkage"
+    },
+    {
+      "feature": "TP_ANO_CONCLUIU",
+      "timing": "registration/pre-exam",
+      "coding_note": "",
+      "2018": "yes",
+      "2020": "yes",
+      "2021": "yes",
+      "2022": "yes",
+      "2023": "yes",
+      "2024": "no_individual_linkage",
+      "2025": "no_individual_linkage"
+    },
+    {
+      "feature": "TP_ESCOLA",
+      "timing": "registration/pre-exam",
+      "coding_note": "2018 raw 3=Exterior,4=Privada; 2020+ raw 3=Privada,4=Exterior. Harmonized to 1=not informed,2=public,3=private,4=exterior.",
+      "2018": "yes",
+      "2020": "yes",
+      "2021": "yes",
+      "2022": "yes",
+      "2023": "yes",
+      "2024": "no_individual_linkage",
+      "2025": "no_individual_linkage"
+    },
+    {
+      "feature": "TP_ENSINO",
+      "timing": "registration/pre-exam",
+      "coding_note": "Missingness differs substantially across editions; missing is an explicit Unknown category.",
+      "2018": "yes",
+      "2020": "yes",
+      "2021": "yes",
+      "2022": "yes",
+      "2023": "yes",
+      "2024": "no_individual_linkage",
+      "2025": "no_individual_linkage"
+    },
+    {
+      "feature": "SG_UF_PROVA",
+      "timing": "registration/pre-exam",
+      "coding_note": "",
+      "2018": "yes",
+      "2020": "yes",
+      "2021": "yes",
+      "2022": "yes",
+      "2023": "yes",
+      "2024": "no_individual_linkage",
+      "2025": "no_individual_linkage"
+    },
+    {
+      "feature": "TP_LINGUA",
+      "timing": "registration/pre-exam",
+      "coding_note": "",
+      "2018": "yes",
+      "2020": "yes",
+      "2021": "yes",
+      "2022": "yes",
+      "2023": "yes",
+      "2024": "no_individual_linkage",
+      "2025": "no_individual_linkage"
+    },
+    {
+      "feature": "TP_DEPENDENCIA_ADM_ESC",
+      "timing": "registration/pre-exam school context",
+      "coding_note": "",
+      "2018": "yes",
+      "2020": "yes",
+      "2021": "yes",
+      "2022": "yes",
+      "2023": "yes",
+      "2024": "no_individual_linkage",
+      "2025": "no_individual_linkage"
+    },
+    {
+      "feature": "TP_LOCALIZACAO_ESC",
+      "timing": "registration/pre-exam school context",
+      "coding_note": "",
+      "2018": "yes",
+      "2020": "yes",
+      "2021": "yes",
+      "2022": "yes",
+      "2023": "yes",
+      "2024": "no_individual_linkage",
+      "2025": "no_individual_linkage"
+    },
+    {
+      "feature": "TP_SIT_FUNC_ESC",
+      "timing": "registration/pre-exam school context",
+      "coding_note": "",
+      "2018": "yes",
+      "2020": "yes",
+      "2021": "yes",
+      "2022": "yes",
+      "2023": "yes",
+      "2024": "no_individual_linkage",
+      "2025": "no_individual_linkage"
+    },
+    {
+      "feature": "SG_UF_ESC",
+      "timing": "registration/pre-exam school context",
+      "coding_note": "",
+      "2018": "yes",
+      "2020": "yes",
+      "2021": "yes",
+      "2022": "yes",
+      "2023": "yes",
+      "2024": "no_individual_linkage",
+      "2025": "no_individual_linkage"
+    },
+    {
+      "feature": "Q001",
+      "timing": "pre-exam socioeconomic questionnaire",
+      "coding_note": "",
+      "2018": "yes",
+      "2020": "yes",
+      "2021": "yes",
+      "2022": "yes",
+      "2023": "yes",
+      "2024": "no_individual_linkage",
+      "2025": "no_individual_linkage"
+    },
+    {
+      "feature": "Q002",
+      "timing": "pre-exam socioeconomic questionnaire",
+      "coding_note": "",
+      "2018": "yes",
+      "2020": "yes",
+      "2021": "yes",
+      "2022": "yes",
+      "2023": "yes",
+      "2024": "no_individual_linkage",
+      "2025": "no_individual_linkage"
+    },
+    {
+      "feature": "Q003",
+      "timing": "pre-exam socioeconomic questionnaire",
+      "coding_note": "",
+      "2018": "yes",
+      "2020": "yes",
+      "2021": "yes",
+      "2022": "yes",
+      "2023": "yes",
+      "2024": "no_individual_linkage",
+      "2025": "no_individual_linkage"
+    },
+    {
+      "feature": "Q004",
+      "timing": "pre-exam socioeconomic questionnaire",
+      "coding_note": "",
+      "2018": "yes",
+      "2020": "yes",
+      "2021": "yes",
+      "2022": "yes",
+      "2023": "yes",
+      "2024": "no_individual_linkage",
+      "2025": "no_individual_linkage"
+    },
+    {
+      "feature": "Q005",
+      "timing": "pre-exam socioeconomic questionnaire",
+      "coding_note": "",
+      "2018": "yes",
+      "2020": "yes",
+      "2021": "yes",
+      "2022": "yes",
+      "2023": "yes",
+      "2024": "no_individual_linkage",
+      "2025": "no_individual_linkage"
+    },
+    {
+      "feature": "Q006",
+      "timing": "pre-exam socioeconomic questionnaire",
+      "coding_note": "",
+      "2018": "yes",
+      "2020": "yes",
+      "2021": "yes",
+      "2022": "yes",
+      "2023": "yes",
+      "2024": "no_individual_linkage",
+      "2025": "no_individual_linkage"
+    },
+    {
+      "feature": "Q008",
+      "timing": "pre-exam socioeconomic questionnaire",
+      "coding_note": "",
+      "2018": "yes",
+      "2020": "yes",
+      "2021": "yes",
+      "2022": "yes",
+      "2023": "yes",
+      "2024": "no_individual_linkage",
+      "2025": "no_individual_linkage"
+    },
+    {
+      "feature": "Q010",
+      "timing": "pre-exam socioeconomic questionnaire",
+      "coding_note": "",
+      "2018": "yes",
+      "2020": "yes",
+      "2021": "yes",
+      "2022": "yes",
+      "2023": "yes",
+      "2024": "no_individual_linkage",
+      "2025": "no_individual_linkage"
+    },
+    {
+      "feature": "Q022",
+      "timing": "pre-exam socioeconomic questionnaire",
+      "coding_note": "",
+      "2018": "yes",
+      "2020": "yes",
+      "2021": "yes",
+      "2022": "yes",
+      "2023": "yes",
+      "2024": "no_individual_linkage",
+      "2025": "no_individual_linkage"
+    },
+    {
+      "feature": "Q024",
+      "timing": "pre-exam socioeconomic questionnaire",
+      "coding_note": "Present in 2018-2023; absent from 2024/2025 PARTICIPANTES.",
+      "2018": "yes",
+      "2020": "yes",
+      "2021": "yes",
+      "2022": "yes",
+      "2023": "yes",
+      "2024": "absent",
+      "2025": "absent"
+    },
+    {
+      "feature": "Q025",
+      "timing": "pre-exam socioeconomic questionnaire",
+      "coding_note": "Present in 2018-2023; absent from 2024/2025 PARTICIPANTES.",
+      "2018": "yes",
+      "2020": "yes",
+      "2021": "yes",
+      "2022": "yes",
+      "2023": "yes",
+      "2024": "absent",
+      "2025": "absent"
+    }
+  ]
+}

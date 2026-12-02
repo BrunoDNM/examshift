@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ExamShift static report — research</title>
+<style>
+    body { font-family: Inter, system-ui, sans-serif; margin: 0; background:#f8fafc; color:#0f172a; }
+    main { max-width: 1150px; margin: 0 auto; padding: 2.5rem 1.5rem 4rem; }
+    h1 { color:#1e3a8a; margin-bottom:.2rem; }
+    h2 { color:#1e3a8a; margin-top:2.2rem; border-bottom:1px solid #e2e8f0; padding-bottom:.35rem; }
+    .subtitle { color:#475569; margin-top:0; }
+    .meta { color:#64748b; font-size:.9rem; }
+    table.dataframe { border-collapse: collapse; width:100%; font-size:.88rem; background:white; }
+    table.dataframe th, table.dataframe td { border:1px solid #e2e8f0; padding:.45rem .55rem; text-align:left; vertical-align:top; }
+    table.dataframe th { background:#eff6ff; }
+    .note { background:#fff7ed; border-left:4px solid #f59e0b; padding:.8rem 1rem; margin:1rem 0; }
+    .muted { color:#64748b; }
+    code { background:#f1f5f9; padding:.1rem .3rem; border-radius:4px; }
+    </style>
+</head>
+<body>
+<main>
+<h1>ExamShift — static research report</h1>
+<p class="subtitle">Profile: <strong>research</strong> · generated from saved artifacts</p>
+<p class="meta">Config fingerprint: <code>954655886bd9aac0</code> ·
+Data source: <code>real</code> ·
+Generated: 2026-11-14T18:24:04Z</p>
+
+<div class="note">
+This page is generated from JSON artifacts. It does not contain synthetic numbers.
+The interactive Streamlit dashboard reads the same artifacts. 2019 is absent from the
+local collection; 2024/2025 are aggregate-only because the official files are not
+individually linkable.
+</div>
+
+<h2>Hypotheses</h2>
+<table class="dataframe dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Hypothesis</th>
+      <th>Status</th>
+      <th>Evidence</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>H1_temporal_degradation</td>
+      <td>observed</td>
+      <td>{"mean_rpd": 0.0954, "positive_rpd_fraction": 1.0, "min_rpd": 0.0083, "max_rpd": 0.206, "evidence": "Experiment A; expanding-window forward evaluation."}</td>
+    </tr>
+    <tr>
+      <td>H3_model_divergence</td>
+      <td>inconclusive</td>
+      <td>{"max_between_model_rpd_range": 0.052, "between_model_rpd_range_by_protocol": {"T2020": 0.052, "T2021": 0.0166, "T2022": 0.0121, "T2023": 0.0288}, "model_rpd_ranges_across_years": {"mean": 0.1633, "ridge": 0.195, "elastic_net": 0.1429, "random_forest": 0.1535, "hist_gb": 0.1561, "lightgbm": 0.1554, "xgboost": 0.1548, "tabular_mlp": 0.1445}}</td>
+    </tr>
+    <tr>
+      <td>H2_subgroup_disparity</td>
+      <td>observed</td>
+      <td>{"max_disparity_ratio_learned": 1.236, "mean_disparity_ratio_learned": 1.146, "max_disparity_ratio_all_models": 1.635}</td>
+    </tr>
+    <tr>
+      <td>H4_earf</td>
+      <td>not_supported</td>
+      <td>{"delta_worst_group_mae": 1.312, "full_seed_worst_group_deltas": {"42": 1.315, "43": 2.384, "44": 0.235}, "full_seed_deltas_all_negative": false, "erm_mae": 82.574, "full_transductive_mae": 83.455, "dro_only_mae": 82.888}</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Temporal generalization</h2>
+<table class="dataframe dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Protocol</th>
+      <th>Test year</th>
+      <th>Model</th>
+      <th>Test MAE</th>
+      <th>MAE SD</th>
+      <th>R2</th>
+      <th>RPD</th>
+      <th>Worst income MAE</th>
+      <th>PICP90</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>T2020</td>
+      <td>2020</td>
+      <td>mean</td>
+      <td>99.1170</td>
+      <td>0.0000</td>
+      <td>-0.0125</td>
+      <td>0.1882</td>
+      <td>145.357</td>
+      <td>0.8216</td>
+    </tr>
+    <tr>
+      <td>T2020</td>
+      <td>2020</td>
+      <td>ridge</td>
+      <td>83.0230</td>
+      <td>0.0000</td>
+      <td>0.2538</td>
+      <td>0.2060</td>
+      <td>93.454</td>
+      <td>0.8289</td>
+    </tr>
+    <tr>
+      <td>T2020</td>
+      <td>2020</td>
+      <td>elastic_net</td>
+      <td>79.4490</td>
+      <td>0.0000</td>
+      <td>0.3211</td>
+      <td>0.1540</td>
+      <td>94.274</td>
+      <td>0.8516</td>
+    </tr>
+    <tr>
+      <td>T2020</td>
+      <td>2020</td>
+      <td>random_forest</td>
+      <td>80.4930</td>
+      <td>0.0000</td>
+      <td>0.3073</td>
+      <td>0.1631</td>
+      <td>89.435</td>
+      <td>0.8538</td>
+    </tr>
+    <tr>
+      <td>T2020</td>
+      <td>2020</td>
+      <td>hist_gb</td>
+      <td>78.8470</td>
+      <td>0.0000</td>
+      <td>0.3332</td>
+      <td>0.1656</td>
+      <td>87.356</td>
+      <td>0.8583</td>
+    </tr>
+    <tr>
+      <td>T2020</td>
+      <td>2020</td>
+      <td>lightgbm</td>
+      <td>78.8020</td>
+      <td>0.0000</td>
+      <td>0.3344</td>
+      <td>0.1653</td>
+      <td>87.260</td>
+      <td>0.8552</td>
+    </tr>
+    <tr>
+      <td>T2020</td>
+      <td>2020</td>
+      <td>xgboost</td>
+      <td>78.9650</td>
+      <td>0.0000</td>
+      <td>0.3314</td>
+      <td>0.1631</td>
+      <td>87.341</td>
+      <td>0.8564</td>
+    </tr>
+    <tr>
+      <td>T2020</td>
+      <td>2020</td>
+      <td>tabular_mlp</td>
+      <td>78.0760</td>
+      <td>0.0000</td>
+      <td>0.3429</td>
+      <td>0.1573</td>
+      <td>88.334</td>
+      <td>0.8667</td>
+    </tr>
+    <tr>
+      <td>T2021</td>
+      <td>2021</td>
+      <td>mean</td>
+      <td>92.1450</td>
+      <td>0.0000</td>
+      <td>-0.0056</td>
+      <td>0.0249</td>
+      <td>139.952</td>
+      <td>0.9058</td>
+    </tr>
+    <tr>
+      <td>T2021</td>
+      <td>2021</td>
+      <td>ridge</td>
+      <td>73.3660</td>
+      <td>0.0000</td>
+      <td>0.3280</td>
+      <td>0.0110</td>
+      <td>87.114</td>
+      <td>0.8953</td>
+    </tr>
+    <tr>
+      <td>T2021</td>
+      <td>2021</td>
+      <td>elastic_net</td>
+      <td>73.3700</td>
+      <td>0.0000</td>
+      <td>0.3283</td>
+      <td>0.0111</td>
+      <td>87.140</td>
+      <td>0.8954</td>
+    </tr>
+    <tr>
+      <td>T2021</td>
+      <td>2021</td>
+      <td>random_forest</td>
+      <td>73.3790</td>
+      <td>0.0000</td>
+      <td>0.3261</td>
+      <td>0.0096</td>
+      <td>86.055</td>
+      <td>0.8931</td>
+    </tr>
+    <tr>
+      <td>T2021</td>
+      <td>2021</td>
+      <td>hist_gb</td>
+      <td>72.0730</td>
+      <td>0.0000</td>
+      <td>0.3484</td>
+      <td>0.0095</td>
+      <td>84.570</td>
+      <td>0.8926</td>
+    </tr>
+    <tr>
+      <td>T2021</td>
+      <td>2021</td>
+      <td>lightgbm</td>
+      <td>71.8800</td>
+      <td>0.0000</td>
+      <td>0.3514</td>
+      <td>0.0099</td>
+      <td>84.427</td>
+      <td>0.8929</td>
+    </tr>
+    <tr>
+      <td>T2021</td>
+      <td>2021</td>
+      <td>xgboost</td>
+      <td>72.2060</td>
+      <td>0.0000</td>
+      <td>0.3471</td>
+      <td>0.0083</td>
+      <td>84.757</td>
+      <td>0.8930</td>
+    </tr>
+    <tr>
+      <td>T2021</td>
+      <td>2021</td>
+      <td>tabular_mlp</td>
+      <td>72.1220</td>
+      <td>0.0000</td>
+      <td>0.3456</td>
+      <td>0.0128</td>
+      <td>84.834</td>
+      <td>0.8917</td>
+    </tr>
+    <tr>
+      <td>T2022</td>
+      <td>2022</td>
+      <td>mean</td>
+      <td>96.4400</td>
+      <td>0.0000</td>
+      <td>-0.0121</td>
+      <td>0.0649</td>
+      <td>149.576</td>
+      <td>0.8866</td>
+    </tr>
+    <tr>
+      <td>T2022</td>
+      <td>2022</td>
+      <td>ridge</td>
+      <td>78.2560</td>
+      <td>0.0000</td>
+      <td>0.3102</td>
+      <td>0.0704</td>
+      <td>91.765</td>
+      <td>0.8750</td>
+    </tr>
+    <tr>
+      <td>T2022</td>
+      <td>2022</td>
+      <td>elastic_net</td>
+      <td>78.2630</td>
+      <td>0.0000</td>
+      <td>0.3102</td>
+      <td>0.0705</td>
+      <td>91.844</td>
+      <td>0.8745</td>
+    </tr>
+    <tr>
+      <td>T2022</td>
+      <td>2022</td>
+      <td>random_forest</td>
+      <td>78.4230</td>
+      <td>0.0000</td>
+      <td>0.3087</td>
+      <td>0.0726</td>
+      <td>90.655</td>
+      <td>0.8766</td>
+    </tr>
+    <tr>
+      <td>T2022</td>
+      <td>2022</td>
+      <td>hist_gb</td>
+      <td>77.0460</td>
+      <td>0.0000</td>
+      <td>0.3314</td>
+      <td>0.0754</td>
+      <td>89.268</td>
+      <td>0.8736</td>
+    </tr>
+    <tr>
+      <td>T2022</td>
+      <td>2022</td>
+      <td>lightgbm</td>
+      <td>77.0720</td>
+      <td>0.0000</td>
+      <td>0.3312</td>
+      <td>0.0754</td>
+      <td>89.220</td>
+      <td>0.8730</td>
+    </tr>
+    <tr>
+      <td>T2022</td>
+      <td>2022</td>
+      <td>xgboost</td>
+      <td>77.4140</td>
+      <td>0.0000</td>
+      <td>0.3268</td>
+      <td>0.0748</td>
+      <td>89.760</td>
+      <td>0.8736</td>
+    </tr>
+    <tr>
+      <td>T2022</td>
+      <td>2022</td>
+      <td>tabular_mlp</td>
+      <td>77.4510</td>
+      <td>0.0000</td>
+      <td>0.3253</td>
+      <td>0.0770</td>
+      <td>91.218</td>
+      <td>0.8725</td>
+    </tr>
+    <tr>
+      <td>T2023</td>
+      <td>2023</td>
+      <td>mean</td>
+      <td>106.2620</td>
+      <td>0.0000</td>
+      <td>-0.0005</td>
+      <td>0.1485</td>
+      <td>158.329</td>
+      <td>0.8392</td>
+    </tr>
+    <tr>
+      <td>T2023</td>
+      <td>2023</td>
+      <td>ridge</td>
+      <td>83.6570</td>
+      <td>0.0000</td>
+      <td>0.3475</td>
+      <td>0.1197</td>
+      <td>92.030</td>
+      <td>0.8644</td>
+    </tr>
+    <tr>
+      <td>T2023</td>
+      <td>2023</td>
+      <td>elastic_net</td>
+      <td>83.6850</td>
+      <td>0.0000</td>
+      <td>0.3474</td>
+      <td>0.1200</td>
+      <td>92.008</td>
+      <td>0.8641</td>
+    </tr>
+    <tr>
+      <td>T2023</td>
+      <td>2023</td>
+      <td>random_forest</td>
+      <td>84.1197</td>
+      <td>0.0045</td>
+      <td>0.3444</td>
+      <td>0.1250</td>
+      <td>92.260</td>
+      <td>0.8643</td>
+    </tr>
+    <tr>
+      <td>T2023</td>
+      <td>2023</td>
+      <td>hist_gb</td>
+      <td>82.3733</td>
+      <td>0.0337</td>
+      <td>0.3698</td>
+      <td>0.1241</td>
+      <td>90.193</td>
+      <td>0.8642</td>
+    </tr>
+    <tr>
+      <td>T2023</td>
+      <td>2023</td>
+      <td>lightgbm</td>
+      <td>82.4880</td>
+      <td>0.0000</td>
+      <td>0.3683</td>
+      <td>0.1254</td>
+      <td>90.268</td>
+      <td>0.8636</td>
+    </tr>
+    <tr>
+      <td>T2023</td>
+      <td>2023</td>
+      <td>xgboost</td>
+      <td>82.7430</td>
+      <td>0.0000</td>
+      <td>0.3644</td>
+      <td>0.1238</td>
+      <td>90.661</td>
+      <td>0.8642</td>
+    </tr>
+    <tr>
+      <td>T2023</td>
+      <td>2023</td>
+      <td>tabular_mlp</td>
+      <td>82.6787</td>
+      <td>0.2409</td>
+      <td>0.3641</td>
+      <td>0.1249</td>
+      <td>90.589</td>
+      <td>0.8631</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>EARF ablation</h2>
+<table class="dataframe dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Condition</th>
+      <th>Access</th>
+      <th>Conformal</th>
+      <th>MAE</th>
+      <th>MAE SD</th>
+      <th>Worst-group MAE</th>
+      <th>PICP90</th>
+      <th>MPIW</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>erm</td>
+      <td>none</td>
+      <td>marginal</td>
+      <td>82.574</td>
+      <td>0.637</td>
+      <td>90.676</td>
+      <td>0.8627</td>
+      <td>295.84</td>
+    </tr>
+    <tr>
+      <td>weight_only</td>
+      <td>unlabeled</td>
+      <td>marginal</td>
+      <td>82.916</td>
+      <td>0.096</td>
+      <td>90.870</td>
+      <td>0.8629</td>
+      <td>295.52</td>
+    </tr>
+    <tr>
+      <td>dro_only</td>
+      <td>none</td>
+      <td>marginal</td>
+      <td>82.888</td>
+      <td>0.433</td>
+      <td>90.645</td>
+      <td>0.8625</td>
+      <td>295.79</td>
+    </tr>
+    <tr>
+      <td>dro_group_conformal</td>
+      <td>none</td>
+      <td>group</td>
+      <td>82.888</td>
+      <td>0.433</td>
+      <td>90.645</td>
+      <td>0.8599</td>
+      <td>294.06</td>
+    </tr>
+    <tr>
+      <td>full_source_only</td>
+      <td>none</td>
+      <td>group</td>
+      <td>82.690</td>
+      <td>0.246</td>
+      <td>90.404</td>
+      <td>0.8598</td>
+      <td>294.80</td>
+    </tr>
+    <tr>
+      <td>full_transductive</td>
+      <td>unlabeled</td>
+      <td>group</td>
+      <td>83.455</td>
+      <td>0.242</td>
+      <td>91.988</td>
+      <td>0.8610</td>
+      <td>297.82</td>
+    </tr>
+    <tr>
+      <td>full_weighted_conformal</td>
+      <td>unlabeled</td>
+      <td>group_weighted</td>
+      <td>83.455</td>
+      <td>0.242</td>
+      <td>91.988</td>
+      <td>0.8571</td>
+      <td>295.21</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Distribution shift</h2>
+<table class="dataframe dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Pair</th>
+      <th>Mean PSI</th>
+      <th>Max PSI</th>
+      <th>MMD</th>
+      <th>Domain AUC</th>
+      <th>Target standardized shift</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2018-&gt;2020</td>
+      <td>0.0672</td>
+      <td>1.0442</td>
+      <td>0.026440</td>
+      <td>0.8850</td>
+      <td>-0.1212</td>
+    </tr>
+    <tr>
+      <td>2018-&gt;2021</td>
+      <td>0.0931</td>
+      <td>1.0599</td>
+      <td>0.028030</td>
+      <td>0.8685</td>
+      <td>0.0110</td>
+    </tr>
+    <tr>
+      <td>2018-&gt;2022</td>
+      <td>0.0983</td>
+      <td>1.0658</td>
+      <td>0.031598</td>
+      <td>0.8764</td>
+      <td>0.0749</td>
+    </tr>
+    <tr>
+      <td>2018-&gt;2023</td>
+      <td>0.0942</td>
+      <td>1.0647</td>
+      <td>0.030254</td>
+      <td>0.8902</td>
+      <td>0.0342</td>
+    </tr>
+    <tr>
+      <td>2020-&gt;2021</td>
+      <td>0.0203</td>
+      <td>0.0452</td>
+      <td>0.047178</td>
+      <td>0.6478</td>
+      <td>0.1453</td>
+    </tr>
+    <tr>
+      <td>2020-&gt;2022</td>
+      <td>0.0247</td>
+      <td>0.0752</td>
+      <td>0.048935</td>
+      <td>0.6528</td>
+      <td>0.2017</td>
+    </tr>
+    <tr>
+      <td>2020-&gt;2023</td>
+      <td>0.0199</td>
+      <td>0.0662</td>
+      <td>0.047774</td>
+      <td>0.6711</td>
+      <td>0.1658</td>
+    </tr>
+    <tr>
+      <td>2021-&gt;2022</td>
+      <td>0.0060</td>
+      <td>0.0325</td>
+      <td>0.023688</td>
+      <td>0.5943</td>
+      <td>0.0609</td>
+    </tr>
+    <tr>
+      <td>2021-&gt;2023</td>
+      <td>0.0089</td>
+      <td>0.0514</td>
+      <td>0.023739</td>
+      <td>0.6276</td>
+      <td>0.0231</td>
+    </tr>
+    <tr>
+      <td>2022-&gt;2023</td>
+      <td>0.0056</td>
+      <td>0.0334</td>
+      <td>0.021850</td>
+      <td>0.5824</td>
+      <td>-0.0427</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>Limitations</h2>
+<ul>
+<li>2019 is absent from the local collection.</li><li>2024 and 2025 cannot be linked at the individual level.</li><li>Temporal test years are not exchangeable with source calibration data.</li><li>Observational associations are not causal effects.</li>
+</ul>
+
+<p class="muted">ExamShift is observational research. Subgroup results are not causal effects.
+Raw microdata are not redistributed.</p>
+</main>
+</body>
+</html>

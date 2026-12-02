@@ -1,0 +1,196 @@
+{
+  "profile": "development",
+  "generated_at_utc": "2026-11-14T18:38:17Z",
+  "config_fingerprint": "567c063a14d9e7b1",
+  "environment": {
+    "timestamp_utc": "2026-11-14T18:30:36Z",
+    "python": "3.15.0 (3.15.0-1.fc45.aarch64, Oct  9 2026, 00:00:00) [GCC 16.2.1 20260819 (Red Hat 16.2.1-2)]",
+    "platform": "Linux-7.2.12-402.asahi.fc45.aarch64+16k-aarch64-with-glibc2.44",
+    "machine": "aarch64",
+    "processor": "",
+    "cpu_count": 8,
+    "packages": {
+      "numpy": "2.5.4",
+      "pandas": "3.1.1",
+      "polars": "2.1.0",
+      "scipy": "1.18.1",
+      "sklearn": "1.9.1",
+      "duckdb": "2.0.0",
+      "lightgbm": "4.7.0",
+      "xgboost": "3.4.1",
+      "torch": "2.15.0+cpu",
+      "streamlit": "1.67.0",
+      "plotly": "7.1.0",
+      "pyarrow": "26.0.1"
+    },
+    "git_commit": "5dd27588981205b8a8a163cbb990c1dedf38b8d6",
+    "numpy_seed_global": 2147483648
+  },
+  "data_source": "real",
+  "datasets": {
+    "2018": {
+      "rows": 10000,
+      "target_mean": 533.712,
+      "target_std": 102.465,
+      "regions": {
+        "Sudeste": 3524,
+        "Nordeste": 3342,
+        "Norte": 1170,
+        "Sul": 1109,
+        "Centro-Oeste": 855
+      },
+      "income_tiers": {
+        "Low": 6376,
+        "Medium": 2788,
+        "High": 836
+      }
+    },
+    "2020": {
+      "rows": 10000,
+      "target_mean": 518.979,
+      "target_std": 118.757,
+      "regions": {
+        "Nordeste": 3624,
+        "Sudeste": 3317,
+        "Norte": 1225,
+        "Sul": 989,
+        "Centro-Oeste": 845
+      },
+      "income_tiers": {
+        "Low": 6674,
+        "Medium": 2462,
+        "High": 724,
+        "Unknown": 140
+      }
+    },
+    "2021": {
+      "rows": 10000,
+      "target_mean": 535.972,
+      "target_std": 111.568,
+      "regions": {
+        "Nordeste": 3573,
+        "Sudeste": 3376,
+        "Sul": 1124,
+        "Norte": 1069,
+        "Centro-Oeste": 858
+      },
+      "income_tiers": {
+        "Low": 6094,
+        "Medium": 2817,
+        "High": 1089
+      }
+    },
+    "2022": {
+      "rows": 10000,
+      "target_mean": 541.895,
+      "target_std": 117.837,
+      "regions": {
+        "Nordeste": 3607,
+        "Sudeste": 3384,
+        "Sul": 1099,
+        "Norte": 1065,
+        "Centro-Oeste": 845
+      },
+      "income_tiers": {
+        "Low": 6258,
+        "Medium": 2790,
+        "High": 952
+      }
+    },
+    "2023": {
+      "rows": 10000,
+      "target_mean": 536.43,
+      "target_std": 126.507,
+      "regions": {
+        "Nordeste": 3786,
+        "Sudeste": 3264,
+        "Sul": 1094,
+        "Norte": 1063,
+        "Centro-Oeste": 793
+      },
+      "income_tiers": {
+        "Low": 6544,
+        "Medium": 2482,
+        "High": 974
+      }
+    }
+  },
+  "artifacts": {
+    "temporal": true,
+    "geographic": true,
+    "socioeconomic": true,
+    "earf": true,
+    "shift": true,
+    "aggregate_2024_2025": true
+  },
+  "hypotheses": {
+    "H1_temporal_degradation": {
+      "status": "observed",
+      "mean_rpd": 0.0834,
+      "positive_rpd_fraction": 0.7812,
+      "min_rpd": -0.0225,
+      "max_rpd": 0.2287,
+      "evidence": "Experiment A; expanding-window forward evaluation."
+    },
+    "H3_model_divergence": {
+      "status": "inconclusive",
+      "max_between_model_rpd_range": 0.0833,
+      "between_model_rpd_range_by_protocol": {
+        "T2020": 0.0833,
+        "T2021": 0.0293,
+        "T2022": 0.014,
+        "T2023": 0.0269
+      },
+      "model_rpd_ranges_across_years": {
+        "mean": 0.2219,
+        "ridge": 0.1659,
+        "elastic_net": 0.1664,
+        "random_forest": 0.1898,
+        "hist_gb": 0.1872,
+        "lightgbm": 0.1892,
+        "xgboost": 0.1881,
+        "tabular_mlp": 0.1754
+      },
+      "note": "H3 is operationalized as a between-model RPD range above 0.10 within a protocol. A value below that threshold means the models do not diverge substantially, even if a particular pair differs. The earlier prototype's strong claim that the MLP degrades much more than linear models is not reproduced in this run."
+    },
+    "H2_subgroup_disparity": {
+      "status": "observed",
+      "max_disparity_ratio_learned": 1.238,
+      "mean_disparity_ratio_learned": 1.1482,
+      "max_disparity_ratio_all_models": 1.664,
+      "note": "Disparity ratios are descriptive and depend on group definitions. The mean-predictor reference is excluded from the learned-model summary."
+    },
+    "H4_earf": {
+      "status": "not_supported",
+      "delta_worst_group_mae": 1.37,
+      "full_seed_worst_group_deltas": {
+        "42": 1.37
+      },
+      "full_seed_deltas_all_negative": false,
+      "erm_mae": 82.898,
+      "full_transductive_mae": 83.744,
+      "dro_only_mae": 83.905,
+      "note": "A negative delta means the condition reduced worst-group MAE vs ERM. Support requires the mean delta and every seed delta to be negative; the paired confidence intervals are reported separately."
+    }
+  },
+  "limitations": [
+    "2019 is absent from the local collection.",
+    "2024 and 2025 cannot be linked at the individual level.",
+    "Temporal test years are not exchangeable with source calibration data.",
+    "Observational associations are not causal effects."
+  ],
+  "distribution_shift": {
+    "n_pairs": 10,
+    "mean_domain_auc": 0.7208,
+    "max_mean_psi": 0.0953
+  },
+  "aggregate_2024_2025": {
+    "note": "2024/2025 score distributions and participant marginals are computed from separate official files. They are not linked to individual SES or to each other, so no individual-level model evaluation is possible.",
+    "score_means": {
+      "2023_sample": 536.43,
+      "2024": 527.112,
+      "2025": 520.124
+    }
+  },
+  "peak_rss_mb": 1118.77
+}
